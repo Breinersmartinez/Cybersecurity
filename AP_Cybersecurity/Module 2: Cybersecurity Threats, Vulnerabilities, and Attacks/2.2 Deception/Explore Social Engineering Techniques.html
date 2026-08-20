@@ -1,0 +1,5148 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8">
+<style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 1rem;
+      }
+      ol,
+      ul {
+        margin-bottom: 0in;
+      }
+      table {
+        margin-top: 1rem;
+        border: 1px solid gray;
+        width: 7in;
+        border-collapse: collapse;
+      }
+
+      table > thead > tr > .openTableTextBox__table-header-data {
+        text-align: center;
+        margin-top: 6pt;
+        margin-right: 0in;
+        margin-bottom: 6pt;
+        margin-left: 0in;
+        text-align: center;
+        line-height: 115%;
+        page-break-after: avoid;
+        font-size: 10pt;
+        font-family: "Arial", sans-serif;
+        font-weight: bold;
+        background: #dbe5f1;
+        padding: 0.5rem;
+      }
+      .openTableTextBox__answerText
+        table
+        > thead
+        > tr
+        > .openTableTextBox__table-header-data {
+        background: #f2dbdb !important;
+      }
+      .openTextBox__textArea-container {
+        margin-top: 6pt;
+        margin-right: 0in;
+        margin-bottom: 6pt;
+        font-size: 10pt;
+        font-family: "Arial", sans-serif;
+        width: 50%;
+      }
+      .openTableTextBox__fieldset {
+        padding: 5px;
+      }
+      td {
+        margin-top: 3pt;
+        margin-right: 0in;
+        margin-bottom: 3pt;
+        margin-left: 0in;
+        font-size: 10pt;
+        font-family: "Arial", sans-serif;
+        width: 98.85pt;
+        border: solid windowtext 1pt;
+        border-top: none;
+        padding: 0.7pt 5.75pt 0.7pt 5.75pt;
+      }
+      textarea {
+        width: 100%;
+      }
+      .answergray {
+        padding: 0.2rem;
+      }
+
+      .openTableTextBox__widget {
+        margin-top: 6pt;
+        margin-right: 0in;
+        margin-bottom: 6pt;
+        margin-left: 0.25in;
+      }
+
+      .show-answer,
+      .hide-answer {
+        padding: 0.5rem 1rem;
+        background-color: #3d692b;
+        color: #fff;
+        border: 0px;
+        cursor: pointer;
+        margin-bottom: 0.5rem;
+        margin-top: 0.5rem;
+      }
+
+      .openTextBoxController__button-container {
+        display: flex;
+        margin-top: 1rem;
+        margin-bottom: 1rem;
+      }
+
+      .openTextBoxController__button-container .btn-text {
+        margin: 10px;
+      }
+
+      .btn-text {
+        border: 0px;
+        padding: 0.5rem 1rem;
+        background-color: #3d692b;
+        color: #fff;
+        border-radius: 0;
+        cursor: pointer;
+      }
+
+      .u-display-none {
+        display: none;
+      }
+      .openTextBox__postText, openTableTextBox__postText {
+        margin-top: 0.5rem;
+      }
+      .edit-comment {
+        display: none;
+      }
+      .js-heading-inner {
+        display: none;
+      }
+      .block__title-inner,
+      .article__title-inner {
+        display: block;
+        font-size: 1.5em;
+        margin-block-start: 0.83em;
+        margin-block-end: 0.83em;
+        margin-inline-start: 0px;
+        margin-inline-end: 0px;
+        font-weight: bold;
+      }
+      h2{
+        font-size: 1.25em;
+      }
+      h3{
+        font-size: 1.125em;
+      }
+      .table
+        > .table-inner
+        > .table-wrapper
+        > .table-widget
+        > table
+        > tbody
+        > tr
+        > th {
+        border: solid windowtext 1pt;
+      }
+      table tbody tr th, table thead tr th{
+        border: solid windowtext 1pt;
+        background-color: #d6d8dc;
+      }
+      .openTableTextBox__answerText
+        table
+        > thead
+        > tr
+        > .openTableTextBox__table-header-data {
+        background: #f2dbdb !important;
+      }
+      .command-output > .table-inner > .table-wrapper > .table-widget > table,
+      .command-output
+        > .table-inner
+        > .table-wrapper
+        > .table-widget
+        > table
+        > tbody
+        > tr
+        > td,
+      .command-output
+        > .table-inner
+        > .table-wrapper
+        > .table-widget
+        > table
+        > tbody
+        > tr
+        > th {
+        border: none !important;
+        text-align: right !important;
+      }
+      .simple-table > .table-inner > .table-wrapper{
+        margin-left: 1.5rem;
+      }
+      .openTextBox__widget {
+        margin-left: 1.5rem;
+      }
+      img {
+        width: 30%;
+        height: auto;
+        margin-top: 1rem;
+        margin-left: 3rem;
+      }
+      .answergray {
+        background-color: #ccc;
+      }
+      .openTableTextBox__widget > .answergray {
+        background-color: #fff !important;
+      }
+      li > ul,ol > li{
+        margin-left: 0px !important;
+      }
+      img {
+        width: 30%;
+        height: auto;
+        margin-top: 1rem;
+        margin-left: 3rem;
+      }
+      
+      .component__title{
+        font-family: inherit;
+        font-size: 1.65em;
+        font-weight: 600;
+        line-height: 1.5;
+      }
+
+      .component__body {
+        padding-top: 20px;
+        padding-bottom: 20px;
+      }
+
+      .accessibility-completion-indicator{
+        display: none;
+      }
+
+      .check__hidden {
+        display: none;
+      }
+
+      .check__button {
+        border: none;
+        border-radius: 6px !important;
+        background-color: #6abf4b;
+        color: #fff;
+        min-width: 100px;
+        margin: 0.625rem 0;
+        padding: 0.7rem;
+      }
+
+      .check__widget .check__solution .DevConfigGray {
+        background-color: rgb(214,216,220);
+        font-weight: bold;
+      }
+
+      .check-inner .check__widget .check__solution .DevConfigs {
+        margin: 0px;
+        line-height: 115%;
+        font-family: "Courier New", Courier, monospace;
+      }
+
+      .check__solution  {
+        line-height: 1.5;
+      }
+      .mcq__inner .mcq__widget .mcq__widget-inner {
+        margin-block: 1rem;
+      }
+      .mcq__inner .mcq__widget .mcq__item {
+        display: flex;
+        gap: 0.2rem;
+      }
+      .mcq__inner .mcq__widget .mcq__item .mcq__item-label .mcq__item-text .screenReader-position-text{
+        display: none;
+      }
+      .opentabletextbox-inner .opentabletextBox__widget .openTableTextBox__answerText.answergray {
+        background-color: transparent;
+      }
+      .openTextBox__inner .openTextBox__widget .answergray.is-graphic-in-openTextBox{
+        background-color: transparent;
+      }
+      .openTextBox__inner .openTextBox__widget .answergray.is-graphic-in-openTextBox img{
+        margin-block: 1rem;
+        margin-left: initial;
+      }
+      .component__content .component__body-inner .pageTracer-h4-title-hide {
+        margin-top: 0px;
+        margin-right: 0px;
+        margin-bottom: 0px;
+        font-size: 0px;
+        color: rgb(var(--neutral-2));
+        font-weight: normal;
+      }
+      .table-inner .table__widget table tr.TableHeading th, .table-inner .table__widget table tr.TableHeading td, .table-inner .table__widget table tr td.TableHeading, .opentabletextbox-table thead tr.TableHeading th, .opentabletextbox-table tbody tr.TableHeading td, .opentabletextbox-table tbody tr td.TableHeading {
+        background-color: #d6d8dc;
+        text-align: center;
+        font-weight: bold;
+      }
+      .component__content .component__body-inner .CMD, .component__content .component__body-inner .CMDOutput, .component__content .component__body-inner .CMDOutput__table{
+        margin-top: 4px;
+        margin-inline-end: 0px;
+        margin-bottom: 4px;
+        margin-inline-start: 30px;
+        font-family: "Courier New", Courier, monospace;
+      }
+      [dir="rtl"] .component__content .component__body-inner .CMDOutput__table span {
+        direction: ltr;
+        display: inline-block;
+      }
+      .openTextBox__inner .openTextBox__widget .CMD, .openTextBox__inner .openTextBox__widget .CMDOutput{
+        margin-top: 4px;
+        margin-inline-end: 0px;
+        margin-bottom: 4px;
+        font-family: "Courier New", Courier, monospace;
+      }
+      .openTextBox__inner .openTextBox__widget .DnTbold, .openTextBox__inner .openTextBox__widget .BodyTextL25Bold, .component__content .component__body-inner .BodyTextL25Bold, .component__content .component__body-inner .DnTbold, .table-inner .table__widget table tr .DnTbold {
+        font-weight: bold;
+      }
+      .component__content .component__body-inner .SubStepNum {
+        text-indent: -25.5px;
+        margin-inline-start: 50px;
+      }
+      .component__content .component__body-inner .BodyTextL50 {
+        margin-inline-start: 30px;
+      }
+      .component__content .component__body-inner .Bulletlevel1 {
+        text-indent: -19px;
+        margin-inline-start: 48px;
+      }
+      .component__content .component__body-inner .Bulletlevel2 {
+          text-indent: -19px;
+          margin-inline-start: 72px;
+      }
+      .openTextBox__inner .openTextBox__widget .ReflectionQ, .component__content .component__body-inner .SubStepAlpha {
+          text-indent: -25.5px;
+          margin-inline-start: 30px;
+      }
+    </style>
+
+</head><body><!---->
+            <div class="article 9c7114b5-99b3-492e-90d8-87458b3cbba9 remove-padding-top remove-padding-bottom ">
+                <div class="article__inner">
+                <div class=" no-adaptive-scroll">
+                    <!--?lit$3591490943$-->
+                        <div class=""> 
+                            <base-view type="article" model="[object Object]" customclass="" lowercase_component="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="article__header-wrapper remove-padding-top remove-padding-bottom ">
+        <div class="article__header ">
+          <div class="article__header-inner ">
+            <!--?lit$3591490943$-->
+      <div class="article__title ">
+        <!--?lit$3591490943$--><heading-view aria-hidden="true" id="9c7114b5-99b3-492e-90d8-87458b3cbba9-heading-view" headingtitle="Section" modelid="9c7114b5-99b3-492e-90d8-87458b3cbba9" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="js-heading is-incomplete">
+        <div class="js-heading-inner" role="heading" id="article-heading" aria-level="2">
+        <span class="aria-label"> <!--?lit$3591490943$-->Incomplete &nbsp;<!--?lit$3591490943$-->Section</span>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></heading-view>
+        <div tabindex="0" role="heading" class="article__title-inner " aria-level="2">
+          <span class="accessibility-completion-indicator"><!--?lit$3591490943$-->Incomplete </span>
+          <!--?lit$3591490943$-->Lab - Explore Social Engineering Techniques
+        </div>
+      </div>
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                            <div class="block__container " style="">
+                                <!--?lit$3591490943$--><!---->
+                                    <block-view modelid="676c51bd-a100-4260-89f0-3b03f8eb54e7" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme" sgpulse-type="block" style="width: 7.14286%;"><!---->
+                
+                <div data-socialgoodpulse-id="676c51bd-a100-4260-89f0-3b03f8eb54e7" class="676c51bd-a100-4260-89f0-3b03f8eb54e7 block  ">
+                    <div class="block__inner">    
+                    <base-view type="block" modelid="676c51bd-a100-4260-89f0-3b03f8eb54e7" model="[object Object]" customclass="" lowercase_component="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="block__header-wrapper  ">
+        <div class="block__header ">
+          <div class="block__header-inner ">
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                        <div class="component__container">                            
+                                <!--?lit$3591490943$--><!----><text-view modelid="5e806223-4af1-4b6d-814b-8ae9def601ec" class="is-full" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme" sgpulse-type="component"><!---->
+        <div class="text-inner component__inner">
+            <div class="component__header-container">
+                <div data-socialgoodpulse-id="5e806223-4af1-4b6d-814b-8ae9def601ec" class="component text 5e806223-4af1-4b6d-814b-8ae9def601ec  is-full   ">
+                    <base-view type="component" lowercase_component="text" model="[object Object]" customclass="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="component__header-wrapper  ">
+        <div class="component__header text__header">
+          <div class="component__header-inner text__header-inner">
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+      <div class="component__content">
+        <div tabindex="0" class="component__body text__body">
+          <div class="component__body-inner text__body-inner"><!--?lit$3591490943$--><h2>Objectives</h2><p class="BodyTextL25Bold"><strong>Part 1: Explore Social Engineering Techniques</strong></p> <p class="BodyTextL25Bold"><strong>Part 2: Create a Cybersecurity Awareness Poster</strong></p> <h2>Introduction</h2> <p>Cybersecurity is critical because it involves protecting unauthorized access to sensitive data, personally identifiable information (PII), protected health information (PHI), personal information, intellectual property (IP), and sensitive systems. Social engineering is a broad range of malicious activities accomplished by psychologically manipulating people into performing actions or divulging confidential information. In this lab, you will explore social engineering techniques, sometimes called human hacking, which is a broad category for different types of attacks.</p> <h2>Required Resources</h2> <p>PC or mobile device with internet access</p> <h2>Background / Scenario</h2> <p>Recent research reveals that the most common types of cyberattacks are becoming more sophisticated, and the attack targets are growing. The purpose of an attack is to steal information, disable systems or critical services, disrupt systems, activities, and operations. Some attacks are designed to destroy information or information systems, maliciously control a computing environment or its infrastructure, or destroy the integrity of data and/or information systems. One of the most effective ways an attacker can gain access to an organization’s network is through simple deception. In the cybersecurity world this is call social engineering.</p> <p><strong>Social Engineering Attacks</strong></p> <p>Social engineering attacks are very effective because people want to trust other people and social engineering attacks are not the kind of attack that the average user guards against; users are concerned with botnets, identity theft or ransomware. These are big external threats, so they do not think to question what seems to be a legitimate-looking message.</p> <p><strong>Baiting</strong></p> <p>Baiting relies on the curiosity or greed of the victim. What distinguishes baiting from other types of social engineering is the promise of an item or good that hackers use to entice victims. Baiters may offer users free music or movie downloads if the users surrender their login credentials to a certain site. Baiting attacks are not restricted to online schemes. Attackers can exploit human curiosity with physical media like USB drives.</p> <p><strong>Shoulder Surfing</strong></p> <p>Shoulder surfing is literally looking over someone's shoulder to get information. Shoulder surfing is an effective way to get information in crowded places because it is relatively easy to stand next to someone and watch as they fill out a form or enter a PIN number at an ATM machine. Shoulder surfing can also be done long distance with the aid of modern cell phones, binoculars, or other vision-enhancing devices. To prevent shoulder surfing, experts recommend that you shield paperwork or your keypad from view by using your body or cupping your hand. There are even screen shields that make shoulder surfing much more difficult.</p> <p><strong>Pretexting</strong></p> <p>Pretexting is using deception to create a scenario to convince victims to divulge information they should not divulge. Pretexting is often used against organizations that retain client data, such as financial data, credit card numbers, utilities account numbers, and other sensitive information. Pretexters often request information from individuals in an organization by impersonating a supervisor, helpdesk clerk, or client, usually by phone, email, or text.</p> <p><strong>Phishing, spear phishing, and whaling attacks</strong></p> <p>In phishing attacks, the attackers try to obtain personal information or data, like username, password, and credit card details, by disguising themselves as trustworthy entities. Phishing is mainly conducted through emails and phone calls. Spear phishing is more targeted version of the phishing in which an attacker chooses specific individuals or enterprises and then customizes their phishing attack to their victims to make it less conspicuous. Whaling is when the specific target is a high-profile employee such as a CEO or CFO.</p> <p><strong>Scareware and ransomware</strong></p> <p>Ransomware attacks involve injecting malware that encrypts a victim’s critical data.  The cyber criminals request a ransom to be paid to decrypt the data. However, even if a ransom is paid, there is no guarantee the cyber criminals will decrypt the information. Ransomware is one of the fastest growing types of cyberattack and has affected thousands of financial organizations, government agencies, healthcare facilities, even schools and our education systems.</p> <p>Scareware takes advantage of a user’s fear by coaxing them into installing fake antivirus software.</p> <p><strong>Tailgating</strong></p> <p>Tailgating tricks the victim into helping the attacker gain unauthorized access into the organization’s physical facilities. The attacker seeks entry into a restricted area where access is controlled by software-based electronic devices or human guards. Tailgating can also involve the attacker following an employee closely to pass through a locked door before the door locks behind the employee.</p> <p><strong>Dumpster diving</strong></p> <p>In the world of social engineering, dumpster diving is a technique used to retrieve discarded information thrown in the trash to carry out an attack on a person or organization. Dumpster diving is not limited to searching through the trash for obvious treasures like access codes or passwords written down on sticky notes, it can also involve electronic information left on desktops, or stored on USB drives.</p> <h2>Part 1. Explore Social Engineering Techniques</h2> <h3>Step 1: Explore Baiting, Shoulder Surfing, and Pretexting.</h3> <p>The National Support Center for Systems Security and Information Assurance (CSSIA) hosts a <strong>Social Engineering Interactive</strong> activity. The current link to the site is <a href="https://www.caeepnc.org/social_engineering/" target="_blank">https://www.caeepnc.org/social_engineering/</a>. However, if the link changes, try searching for #CSSIA Social Engineering Interactive#.</p><p>Click <strong>Next</strong> in the interactive activity, and then use the content to answer the following questions.</p></div>
+        </div>
+      </div>
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                </div>
+            </div>
+        </div>
+
+        <!-- div><div class="component__inner"></div></div -->
+        <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></text-view><!---->
+                            </div>                     
+                    </div>
+                </div>
+            <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></block-view>
+                                <!----><!---->
+                                    <block-view modelid="666975ea-a342-4ab1-be3c-c8672a54f8fe" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme" sgpulse-type="block" style="width: 7.14286%;"><!---->
+                
+                <div data-socialgoodpulse-id="666975ea-a342-4ab1-be3c-c8672a54f8fe" class="666975ea-a342-4ab1-be3c-c8672a54f8fe block  ">
+                    <div class="block__inner">    
+                    <base-view type="block" modelid="666975ea-a342-4ab1-be3c-c8672a54f8fe" model="[object Object]" customclass="" lowercase_component="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="block__header-wrapper  ">
+        <div class="block__header ">
+          <div class="block__header-inner ">
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                        <div class="component__container">                            
+                                <!--?lit$3591490943$--><!----><opentextbox-view modelid="5fc2d7e7-5e79-4e88-a0b6-61e3de562bbd" class="is-full" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme" sgpulse-type="component"><!---->
+        <div class="component">
+          <div class="component__inner openTextBox__inner">
+            <div data-socialgoodpulse-id="5fc2d7e7-5e79-4e88-a0b6-61e3de562bbd" class="component opentextbox 5fc2d7e7-5e79-4e88-a0b6-61e3de562bbd  is-undefined   ">
+              <div class="component__header-container">
+                <div data-socialgoodpulse-id="5fc2d7e7-5e79-4e88-a0b6-61e3de562bbd" class="opentabletextbox ">
+                  <base-view type="component" lowercase_component="openTextBox" model="[object Object]" customclass="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="component__header-wrapper  ">
+        <div class="component__header openTextBox__header">
+          <div class="component__header-inner openTextBox__header-inner">
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                </div>
+              </div>
+                  <div class="component__widget openTextBox__widget question-container">
+                      <!--?lit$3591490943$--> <div class="openTextBox__preText"><!--?lit$3591490943$--><p class="BodyTextL25">What is baiting? Did you click on the USB drive? What happened to the victim’s system?</p></div>                         
+      
+                      <div class="openTextBox__textArea-container">
+                          <fieldset class="openTextBox__fieldset" tabindex="0">
+                          <legend class="openTextBox__legend">
+                            <!--?lit$3591490943$--><!--?lit$3591490943$-->Answer Area<!--?-->
+                          </legend>
+                          <textarea class="openTextBox__textArea" rows="3" name="answerArea" placeholder="Type your answer here." aria-label="Type your answer here.">&lt;!----&gt;&lt;!----&gt;</textarea>
+                          </fieldset>
+                      </div>
+                      <div tabindex="0" class="openTextBox__answerText answergray  hide">
+                        <!--?lit$3591490943$-->
+                      <!--?lit$3591490943$--><p class="BodyTextL50Answer"><span class="AnswerGray"><span style="border:none"><span style="border:none">Baiting is using a false promise to gain a victim’s interest to lure them into a trap that steals their personal information or infects their systems with malware. Yes – the system is compromised by malware.</span></span></span><span class="AnswerGray"><span style="border:none"><span style="border:none"></span></span></span></p>
+                    </div>
+
+                      <div class="btn__container">                        
+                        <button class="btn-text openTextBox__showButton show-answer show"><!--?lit$3591490943$-->Show Answer</button>     
+                        <button class="btn-text openTextBox__hideButton hide-answer hide"><!--?lit$3591490943$-->Hide Answer</button>                    
+                      </div>
+                      <!--?lit$3591490943$--><!--?-->
+                  </div>
+              </div>
+            </div>
+          </div>
+        
+      <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></opentextbox-view><!---->
+                            </div>                     
+                    </div>
+                </div>
+            <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></block-view>
+                                <!----><!---->
+                                    <block-view modelid="2b1b3d61-08f1-4717-92fc-8df835ad87e9" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme" sgpulse-type="block" style="width: 7.14286%;"><!---->
+                
+                <div data-socialgoodpulse-id="2b1b3d61-08f1-4717-92fc-8df835ad87e9" class="2b1b3d61-08f1-4717-92fc-8df835ad87e9 block  ">
+                    <div class="block__inner">    
+                    <base-view type="block" modelid="2b1b3d61-08f1-4717-92fc-8df835ad87e9" model="[object Object]" customclass="" lowercase_component="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="block__header-wrapper  ">
+        <div class="block__header ">
+          <div class="block__header-inner ">
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                        <div class="component__container">                            
+                                <!--?lit$3591490943$--><!----><opentextbox-view modelid="7f3d89b2-2c16-44da-8bc6-f92c929fead4" class="is-full" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme" sgpulse-type="component"><!---->
+        <div class="component">
+          <div class="component__inner openTextBox__inner">
+            <div data-socialgoodpulse-id="7f3d89b2-2c16-44da-8bc6-f92c929fead4" class="component opentextbox 7f3d89b2-2c16-44da-8bc6-f92c929fead4  is-undefined   ">
+              <div class="component__header-container">
+                <div data-socialgoodpulse-id="7f3d89b2-2c16-44da-8bc6-f92c929fead4" class="opentabletextbox ">
+                  <base-view type="component" lowercase_component="openTextBox" model="[object Object]" customclass="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="component__header-wrapper  ">
+        <div class="component__header openTextBox__header">
+          <div class="component__header-inner openTextBox__header-inner">
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                </div>
+              </div>
+                  <div class="component__widget openTextBox__widget question-container">
+                      <!--?lit$3591490943$--> <div class="openTextBox__preText"><!--?lit$3591490943$--><p class="BodyTextL25">What is Shoulder Surfing? What device was used to perform the shoulder surfing? What information was gained?</p></div>                         
+      
+                      <div class="openTextBox__textArea-container">
+                          <fieldset class="openTextBox__fieldset" tabindex="0">
+                          <legend class="openTextBox__legend">
+                            <!--?lit$3591490943$--><!--?lit$3591490943$-->Answer Area<!--?-->
+                          </legend>
+                          <textarea class="openTextBox__textArea" rows="3" name="answerArea" placeholder="Type your answer here." aria-label="Type your answer here.">&lt;!----&gt;&lt;!----&gt;</textarea>
+                          </fieldset>
+                      </div>
+                      <div tabindex="0" class="openTextBox__answerText answergray  hide">
+                        <!--?lit$3591490943$-->
+                      <!--?lit$3591490943$--><p class="BodyTextL50Answer"><span class="AnswerGray"><span style="border:none"><span style="border:none">Shoulder surfing is looking over someone’s shoulder while they are using a computer and visually capturing logins or passwords or other sensitive information. A Cell Phone. Login and Password information.</span></span></span><span class="AnswerGray"><span style="border:none"><span style="border:none"></span></span></span></p>
+                    </div>
+
+                      <div class="btn__container">                        
+                        <button class="btn-text openTextBox__showButton show-answer show"><!--?lit$3591490943$-->Show Answer</button>     
+                        <button class="btn-text openTextBox__hideButton hide-answer hide"><!--?lit$3591490943$-->Hide Answer</button>                    
+                      </div>
+                      <!--?lit$3591490943$--><!--?-->
+                  </div>
+              </div>
+            </div>
+          </div>
+        
+      <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></opentextbox-view><!---->
+                            </div>                     
+                    </div>
+                </div>
+            <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></block-view>
+                                <!----><!---->
+                                    <block-view modelid="4eeb3e44-ea9f-418d-8524-2a404a4de040" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme" sgpulse-type="block" style="width: 7.14286%;"><!---->
+                
+                <div data-socialgoodpulse-id="4eeb3e44-ea9f-418d-8524-2a404a4de040" class="4eeb3e44-ea9f-418d-8524-2a404a4de040 block  ">
+                    <div class="block__inner">    
+                    <base-view type="block" modelid="4eeb3e44-ea9f-418d-8524-2a404a4de040" model="[object Object]" customclass="" lowercase_component="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="block__header-wrapper  ">
+        <div class="block__header ">
+          <div class="block__header-inner ">
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                        <div class="component__container">                            
+                                <!--?lit$3591490943$--><!----><opentextbox-view modelid="96757293-ffb5-4036-96ac-fa660117f01f" class="is-full" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme" sgpulse-type="component"><!---->
+        <div class="component">
+          <div class="component__inner openTextBox__inner">
+            <div data-socialgoodpulse-id="96757293-ffb5-4036-96ac-fa660117f01f" class="component opentextbox 96757293-ffb5-4036-96ac-fa660117f01f  is-undefined   ">
+              <div class="component__header-container">
+                <div data-socialgoodpulse-id="96757293-ffb5-4036-96ac-fa660117f01f" class="opentabletextbox ">
+                  <base-view type="component" lowercase_component="openTextBox" model="[object Object]" customclass="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="component__header-wrapper  ">
+        <div class="component__header openTextBox__header">
+          <div class="component__header-inner openTextBox__header-inner">
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                </div>
+              </div>
+                  <div class="component__widget openTextBox__widget question-container">
+                      <!--?lit$3591490943$--> <div class="openTextBox__preText"><!--?lit$3591490943$--><p class="BodyTextL25">What is Pretexting? What type of information did the cybercriminal request? Would you fall victim?</p></div>                         
+      
+                      <div class="openTextBox__textArea-container">
+                          <fieldset class="openTextBox__fieldset" tabindex="0">
+                          <legend class="openTextBox__legend">
+                            <!--?lit$3591490943$--><!--?lit$3591490943$-->Answer Area<!--?-->
+                          </legend>
+                          <textarea class="openTextBox__textArea" rows="3" name="answerArea" placeholder="Type your answer here." aria-label="Type your answer here.">&lt;!----&gt;&lt;!----&gt;</textarea>
+                          </fieldset>
+                      </div>
+                      <div tabindex="0" class="openTextBox__answerText answergray  hide">
+                        <!--?lit$3591490943$-->
+                      <!--?lit$3591490943$--><p class="BodyTextL50Answer"><span class="AnswerGray"><span style="border:none"><span style="border:none">Pretexting is when an attacker establishes trust with their victim by impersonating persons who have right-to-know authority and asking questions that appear to be required to confirm the victim’s identity, but through which they gather important personal data. Information requested name, work role, etc.</span></span></span><span class="AnswerGray"><span style="border:none"><span style="border:none"></span></span></span></p>
+                    </div>
+
+                      <div class="btn__container">                        
+                        <button class="btn-text openTextBox__showButton show-answer show"><!--?lit$3591490943$-->Show Answer</button>     
+                        <button class="btn-text openTextBox__hideButton hide-answer hide"><!--?lit$3591490943$-->Hide Answer</button>                    
+                      </div>
+                      <!--?lit$3591490943$--><!--?-->
+                  </div>
+              </div>
+            </div>
+          </div>
+        
+      <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></opentextbox-view><!---->
+                            </div>                     
+                    </div>
+                </div>
+            <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></block-view>
+                                <!----><!---->
+                                    <block-view modelid="b59bf731-2c24-4547-8a85-fe072e102fdc" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme" sgpulse-type="block" style="width: 7.14286%;"><!---->
+                
+                <div data-socialgoodpulse-id="b59bf731-2c24-4547-8a85-fe072e102fdc" class="b59bf731-2c24-4547-8a85-fe072e102fdc block  ">
+                    <div class="block__inner">    
+                    <base-view type="block" modelid="b59bf731-2c24-4547-8a85-fe072e102fdc" model="[object Object]" customclass="" lowercase_component="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="block__header-wrapper  ">
+        <div class="block__header ">
+          <div class="block__header-inner ">
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                        <div class="component__container">                            
+                                <!--?lit$3591490943$--><!----><text-view modelid="88e9d13c-088a-451e-991e-7cac5b94f8b3" class="is-full" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme" sgpulse-type="component"><!---->
+        <div class="text-inner component__inner">
+            <div class="component__header-container">
+                <div data-socialgoodpulse-id="88e9d13c-088a-451e-991e-7cac5b94f8b3" class="component text 88e9d13c-088a-451e-991e-7cac5b94f8b3  is-full   ">
+                    <base-view type="component" lowercase_component="text" model="[object Object]" customclass="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="component__header-wrapper  ">
+        <div class="component__header text__header">
+          <div class="component__header-inner text__header-inner">
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+      <div class="component__content">
+        <div tabindex="0" class="component__body text__body">
+          <div class="component__body-inner text__body-inner"><!--?lit$3591490943$--><h3>Step 2: Explore Phishing, Spear Phishing, and Whaling</h3> <p>Phishing is designed to get victims to click on links to malicious websites, open attachments that contain malware, or reveal sensitive information. Use the interactive activity to explore different phishing techniques.</p></div>
+        </div>
+      </div>
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                </div>
+            </div>
+        </div>
+
+        <!-- div><div class="component__inner"></div></div -->
+        <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></text-view><!---->
+                            </div>                     
+                    </div>
+                </div>
+            <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></block-view>
+                                <!----><!---->
+                                    <block-view modelid="13319696-9758-4ecc-9c0a-ba57b898d14a" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme" sgpulse-type="block" style="width: 7.14286%;"><!---->
+                
+                <div data-socialgoodpulse-id="13319696-9758-4ecc-9c0a-ba57b898d14a" class="13319696-9758-4ecc-9c0a-ba57b898d14a block  ">
+                    <div class="block__inner">    
+                    <base-view type="block" modelid="13319696-9758-4ecc-9c0a-ba57b898d14a" model="[object Object]" customclass="" lowercase_component="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="block__header-wrapper  ">
+        <div class="block__header ">
+          <div class="block__header-inner ">
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                        <div class="component__container">                            
+                                <!--?lit$3591490943$--><!----><opentextbox-view modelid="caf799c1-6fe5-465e-bdff-bce97931187a" class="is-full" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme" sgpulse-type="component"><!---->
+        <div class="component">
+          <div class="component__inner openTextBox__inner">
+            <div data-socialgoodpulse-id="caf799c1-6fe5-465e-bdff-bce97931187a" class="component opentextbox caf799c1-6fe5-465e-bdff-bce97931187a  is-undefined   ">
+              <div class="component__header-container">
+                <div data-socialgoodpulse-id="caf799c1-6fe5-465e-bdff-bce97931187a" class="opentabletextbox ">
+                  <base-view type="component" lowercase_component="openTextBox" model="[object Object]" customclass="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="component__header-wrapper  ">
+        <div class="component__header openTextBox__header">
+          <div class="component__header-inner openTextBox__header-inner">
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                </div>
+              </div>
+                  <div class="component__widget openTextBox__widget question-container">
+                      <!--?lit$3591490943$--> <div class="openTextBox__preText"><!--?lit$3591490943$--><p class="BodyTextL25">In this phishing example, what is the ploy the attacker uses to trick the victim to visit the trap website? What is the trap website used for?</p></div>                         
+      
+                      <div class="openTextBox__textArea-container">
+                          <fieldset class="openTextBox__fieldset" tabindex="0">
+                          <legend class="openTextBox__legend">
+                            <!--?lit$3591490943$--><!--?lit$3591490943$-->Answer Area<!--?-->
+                          </legend>
+                          <textarea class="openTextBox__textArea" rows="3" name="answerArea" placeholder="Type your answer here." aria-label="Type your answer here.">&lt;!----&gt;&lt;!----&gt;</textarea>
+                          </fieldset>
+                      </div>
+                      <div tabindex="0" class="openTextBox__answerText answergray  hide">
+                        <!--?lit$3591490943$-->
+                      <!--?lit$3591490943$--><p class="BodyTextL50Answer"><span class="AnswerGray"><span style="border:none"><span style="border:none">The phishing scheme sends a fake notice that the victim has recently attempted to withdraw funds from their account while in another country: $174.99. The scheme is designed to steal the victim credentials including username and password.</span></span></span><span class="AnswerGray"><span style="border:none"><span style="border:none"></span></span></span></p>
+                    </div>
+
+                      <div class="btn__container">                        
+                        <button class="btn-text openTextBox__showButton show-answer show"><!--?lit$3591490943$-->Show Answer</button>     
+                        <button class="btn-text openTextBox__hideButton hide-answer hide"><!--?lit$3591490943$-->Hide Answer</button>                    
+                      </div>
+                      <!--?lit$3591490943$--><!--?-->
+                  </div>
+              </div>
+            </div>
+          </div>
+        
+      <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></opentextbox-view><!---->
+                            </div>                     
+                    </div>
+                </div>
+            <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></block-view>
+                                <!----><!---->
+                                    <block-view modelid="fc319fdf-55bd-4550-92e9-f9d0a4aaab0c" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme" sgpulse-type="block" style="width: 7.14286%;"><!---->
+                
+                <div data-socialgoodpulse-id="fc319fdf-55bd-4550-92e9-f9d0a4aaab0c" class="fc319fdf-55bd-4550-92e9-f9d0a4aaab0c block  ">
+                    <div class="block__inner">    
+                    <base-view type="block" modelid="fc319fdf-55bd-4550-92e9-f9d0a4aaab0c" model="[object Object]" customclass="" lowercase_component="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="block__header-wrapper  ">
+        <div class="block__header ">
+          <div class="block__header-inner ">
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                        <div class="component__container">                            
+                                <!--?lit$3591490943$--><!----><opentextbox-view modelid="984e80f7-3213-4b3b-9592-7204181b2562" class="is-full" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme" sgpulse-type="component"><!---->
+        <div class="component">
+          <div class="component__inner openTextBox__inner">
+            <div data-socialgoodpulse-id="984e80f7-3213-4b3b-9592-7204181b2562" class="component opentextbox 984e80f7-3213-4b3b-9592-7204181b2562  is-undefined   ">
+              <div class="component__header-container">
+                <div data-socialgoodpulse-id="984e80f7-3213-4b3b-9592-7204181b2562" class="opentabletextbox ">
+                  <base-view type="component" lowercase_component="openTextBox" model="[object Object]" customclass="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="component__header-wrapper  ">
+        <div class="component__header openTextBox__header">
+          <div class="component__header-inner openTextBox__header-inner">
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                </div>
+              </div>
+                  <div class="component__widget openTextBox__widget question-container">
+                      <!--?lit$3591490943$--> <div class="openTextBox__preText"><!--?lit$3591490943$--><p class="BodyTextL25">What is the difference between phishing and spear phishing or whaling?</p></div>                         
+      
+                      <div class="openTextBox__textArea-container">
+                          <fieldset class="openTextBox__fieldset" tabindex="0">
+                          <legend class="openTextBox__legend">
+                            <!--?lit$3591490943$--><!--?lit$3591490943$-->Answer Area<!--?-->
+                          </legend>
+                          <textarea class="openTextBox__textArea" rows="3" name="answerArea" placeholder="Type your answer here." aria-label="Type your answer here.">&lt;!----&gt;&lt;!----&gt;</textarea>
+                          </fieldset>
+                      </div>
+                      <div tabindex="0" class="openTextBox__answerText answergray  hide">
+                        <!--?lit$3591490943$-->
+                      <!--?lit$3591490943$--><p class="BodyTextL50Answer"><span class="AnswerGray"><span style="border:none"><span style="border:none">Spear phishing is more targeted version of the phishing, in which an attacker chooses specific individuals or enterprises and then customizes their phishing attack to their victims to make it less conspicuous. Whaling is when the specific target is a high-profile employee such as a CEO or CFO.</span></span></span><spanclass=answergray><span style="border:none"><span style="border:none"></span></span></spanclass=answergray></p>
+                    </div>
+
+                      <div class="btn__container">                        
+                        <button class="btn-text openTextBox__showButton show-answer show"><!--?lit$3591490943$-->Show Answer</button>     
+                        <button class="btn-text openTextBox__hideButton hide-answer hide"><!--?lit$3591490943$-->Hide Answer</button>                    
+                      </div>
+                      <!--?lit$3591490943$--><!--?-->
+                  </div>
+              </div>
+            </div>
+          </div>
+        
+      <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></opentextbox-view><!---->
+                            </div>                     
+                    </div>
+                </div>
+            <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></block-view>
+                                <!----><!---->
+                                    <block-view modelid="ef093fdd-bf87-4759-93ff-33f6a8f3576f" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme" sgpulse-type="block" style="width: 7.14286%;"><!---->
+                
+                <div data-socialgoodpulse-id="ef093fdd-bf87-4759-93ff-33f6a8f3576f" class="ef093fdd-bf87-4759-93ff-33f6a8f3576f block  ">
+                    <div class="block__inner">    
+                    <base-view type="block" modelid="ef093fdd-bf87-4759-93ff-33f6a8f3576f" model="[object Object]" customclass="" lowercase_component="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="block__header-wrapper  ">
+        <div class="block__header ">
+          <div class="block__header-inner ">
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                        <div class="component__container">                            
+                                <!--?lit$3591490943$--><!----><text-view modelid="9ac9785b-6fb7-4a91-a559-706741be5f48" class="is-full" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme" sgpulse-type="component"><!---->
+        <div class="text-inner component__inner">
+            <div class="component__header-container">
+                <div data-socialgoodpulse-id="9ac9785b-6fb7-4a91-a559-706741be5f48" class="component text 9ac9785b-6fb7-4a91-a559-706741be5f48  is-full   ">
+                    <base-view type="component" lowercase_component="text" model="[object Object]" customclass="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="component__header-wrapper  ">
+        <div class="component__header text__header">
+          <div class="component__header-inner text__header-inner">
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+      <div class="component__content">
+        <div tabindex="0" class="component__body text__body">
+          <div class="component__body-inner text__body-inner"><!--?lit$3591490943$--><h3>Step 3: Explore Scareware and Ransomware</h3> <p>Scareware is when victims are deceived into thinking that their system is infected with malware and receive false alarms prompting them to install software that is not needed or is itself malware. Ransomware is a type of malware that threatens to publish the victim's data or encrypts the victim’s data preventing access or the ability to use the data.</p> <p>Victims are prevented from accessing their system or personal files until they make a ransom payment to regain access.</p></div>
+        </div>
+      </div>
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                </div>
+            </div>
+        </div>
+
+        <!-- div><div class="component__inner"></div></div -->
+        <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></text-view><!---->
+                            </div>                     
+                    </div>
+                </div>
+            <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></block-view>
+                                <!----><!---->
+                                    <block-view modelid="98af4673-e3e2-40c4-a29e-741e166ca4fd" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme" sgpulse-type="block" style="width: 7.14286%;"><!---->
+                
+                <div data-socialgoodpulse-id="98af4673-e3e2-40c4-a29e-741e166ca4fd" class="98af4673-e3e2-40c4-a29e-741e166ca4fd block  ">
+                    <div class="block__inner">    
+                    <base-view type="block" modelid="98af4673-e3e2-40c4-a29e-741e166ca4fd" model="[object Object]" customclass="" lowercase_component="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="block__header-wrapper  ">
+        <div class="block__header ">
+          <div class="block__header-inner ">
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                        <div class="component__container">                            
+                                <!--?lit$3591490943$--><!----><opentextbox-view modelid="8acbe955-7ae9-46b0-b501-7dd853278115" class="is-full" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme" sgpulse-type="component"><!---->
+        <div class="component">
+          <div class="component__inner openTextBox__inner">
+            <div data-socialgoodpulse-id="8acbe955-7ae9-46b0-b501-7dd853278115" class="component opentextbox 8acbe955-7ae9-46b0-b501-7dd853278115  is-undefined   ">
+              <div class="component__header-container">
+                <div data-socialgoodpulse-id="8acbe955-7ae9-46b0-b501-7dd853278115" class="opentabletextbox ">
+                  <base-view type="component" lowercase_component="openTextBox" model="[object Object]" customclass="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="component__header-wrapper  ">
+        <div class="component__header openTextBox__header">
+          <div class="component__header-inner openTextBox__header-inner">
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                </div>
+              </div>
+                  <div class="component__widget openTextBox__widget question-container">
+                      <!--?lit$3591490943$--> <div class="openTextBox__preText"><!--?lit$3591490943$--><p class="BodyTextL25">What data does the attacker claim to have in this example? Would you fall for this deception?</p></div>                         
+      
+                      <div class="openTextBox__textArea-container">
+                          <fieldset class="openTextBox__fieldset" tabindex="0">
+                          <legend class="openTextBox__legend">
+                            <!--?lit$3591490943$--><!--?lit$3591490943$-->Answer Area<!--?-->
+                          </legend>
+                          <textarea class="openTextBox__textArea" rows="3" name="answerArea" placeholder="Type your answer here." aria-label="Type your answer here.">&lt;!----&gt;&lt;!----&gt;</textarea>
+                          </fieldset>
+                      </div>
+                      <div tabindex="0" class="openTextBox__answerText answergray  hide">
+                        <!--?lit$3591490943$-->
+                      <!--?lit$3591490943$--><p class="BodyTextL50Answer"><span class="AnswerGray"><span style="border:none"><span style="border:none"></span></span></span></p><p>&gt; Facebook Login</p><p>&gt; Credit Card Details</p><p>&gt; Email Account Login</p> <p>No, now that you know what scareware is, you know better than to call an unknown number or share your account information.</p><span class="AnswerGray"><span style="border:none"><span style="border:none"></span></span></span><p></p>
+                    </div>
+
+                      <div class="btn__container">                        
+                        <button class="btn-text openTextBox__showButton show-answer show"><!--?lit$3591490943$-->Show Answer</button>     
+                        <button class="btn-text openTextBox__hideButton hide-answer hide"><!--?lit$3591490943$-->Hide Answer</button>                    
+                      </div>
+                      <!--?lit$3591490943$--><!--?-->
+                  </div>
+              </div>
+            </div>
+          </div>
+        
+      <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></opentextbox-view><!---->
+                            </div>                     
+                    </div>
+                </div>
+            <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></block-view>
+                                <!----><!---->
+                                    <block-view modelid="5c42092f-c6ca-421d-818e-d1438e57ab04" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme" sgpulse-type="block" style="width: 7.14286%;"><!---->
+                
+                <div data-socialgoodpulse-id="5c42092f-c6ca-421d-818e-d1438e57ab04" class="5c42092f-c6ca-421d-818e-d1438e57ab04 block  ">
+                    <div class="block__inner">    
+                    <base-view type="block" modelid="5c42092f-c6ca-421d-818e-d1438e57ab04" model="[object Object]" customclass="" lowercase_component="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="block__header-wrapper  ">
+        <div class="block__header ">
+          <div class="block__header-inner ">
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                        <div class="component__container">                            
+                                <!--?lit$3591490943$--><!----><opentextbox-view modelid="29b9b73b-20fb-4ff6-8ca3-84876d218ce5" class="is-full" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme" sgpulse-type="component"><!---->
+        <div class="component">
+          <div class="component__inner openTextBox__inner">
+            <div data-socialgoodpulse-id="29b9b73b-20fb-4ff6-8ca3-84876d218ce5" class="component opentextbox 29b9b73b-20fb-4ff6-8ca3-84876d218ce5  is-undefined   ">
+              <div class="component__header-container">
+                <div data-socialgoodpulse-id="29b9b73b-20fb-4ff6-8ca3-84876d218ce5" class="opentabletextbox ">
+                  <base-view type="component" lowercase_component="openTextBox" model="[object Object]" customclass="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="component__header-wrapper  ">
+        <div class="component__header openTextBox__header">
+          <div class="component__header-inner openTextBox__header-inner">
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                </div>
+              </div>
+                  <div class="component__widget openTextBox__widget question-container">
+                      <!--?lit$3591490943$--> <div class="openTextBox__preText"><!--?lit$3591490943$--><p class="BodyTextL25">What is the attacker requesting the victim do to get the data back?</p></div>                         
+      
+                      <div class="openTextBox__textArea-container">
+                          <fieldset class="openTextBox__fieldset" tabindex="0">
+                          <legend class="openTextBox__legend">
+                            <!--?lit$3591490943$--><!--?lit$3591490943$-->Answer Area<!--?-->
+                          </legend>
+                          <textarea class="openTextBox__textArea" rows="3" name="answerArea" placeholder="Type your answer here." aria-label="Type your answer here.">&lt;!----&gt;&lt;!----&gt;</textarea>
+                          </fieldset>
+                      </div>
+                      <div tabindex="0" class="openTextBox__answerText answergray  hide">
+                        <!--?lit$3591490943$-->
+                      <!--?lit$3591490943$--><p class="BodyTextL50Answer"><span class="AnswerGray"><span style="border:none"><span style="border:none"></span></span></span></p><p>Please call the attacker within the next 5 minutes to prevent your computer from being disabled. </p>Call: 44-8000-903-274<span class="AnswerGray"><span style="border:none"><span style="border:none"></span></span></span><p></p>
+                    </div>
+
+                      <div class="btn__container">                        
+                        <button class="btn-text openTextBox__showButton show-answer show"><!--?lit$3591490943$-->Show Answer</button>     
+                        <button class="btn-text openTextBox__hideButton hide-answer hide"><!--?lit$3591490943$-->Hide Answer</button>                    
+                      </div>
+                      <!--?lit$3591490943$--><!--?-->
+                  </div>
+              </div>
+            </div>
+          </div>
+        
+      <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></opentextbox-view><!---->
+                            </div>                     
+                    </div>
+                </div>
+            <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></block-view>
+                                <!----><!---->
+                                    <block-view modelid="83d544fa-6a6b-47c9-912a-be08358ed83c" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme" sgpulse-type="block" style="width: 7.14286%;"><!---->
+                
+                <div data-socialgoodpulse-id="83d544fa-6a6b-47c9-912a-be08358ed83c" class="83d544fa-6a6b-47c9-912a-be08358ed83c block  ">
+                    <div class="block__inner">    
+                    <base-view type="block" modelid="83d544fa-6a6b-47c9-912a-be08358ed83c" model="[object Object]" customclass="" lowercase_component="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="block__header-wrapper  ">
+        <div class="block__header ">
+          <div class="block__header-inner ">
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                        <div class="component__container">                            
+                                <!--?lit$3591490943$--><!----><opentextbox-view modelid="d68881a7-8d4b-4b88-a115-6414063e83a9" class="is-full" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme" sgpulse-type="component"><!---->
+        <div class="component">
+          <div class="component__inner openTextBox__inner">
+            <div data-socialgoodpulse-id="d68881a7-8d4b-4b88-a115-6414063e83a9" class="component opentextbox d68881a7-8d4b-4b88-a115-6414063e83a9  is-undefined   ">
+              <div class="component__header-container">
+                <div data-socialgoodpulse-id="d68881a7-8d4b-4b88-a115-6414063e83a9" class="opentabletextbox ">
+                  <base-view type="component" lowercase_component="openTextBox" model="[object Object]" customclass="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="component__header-wrapper  ">
+        <div class="component__header openTextBox__header">
+          <div class="component__header-inner openTextBox__header-inner">
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                </div>
+              </div>
+                  <div class="component__widget openTextBox__widget question-container">
+                      <!--?lit$3591490943$--> <div class="openTextBox__preText"><!--?lit$3591490943$--><p class="BodyTextL25">What is tailgating?</p></div>                         
+      
+                      <div class="openTextBox__textArea-container">
+                          <fieldset class="openTextBox__fieldset" tabindex="0">
+                          <legend class="openTextBox__legend">
+                            <!--?lit$3591490943$--><!--?lit$3591490943$-->Answer Area<!--?-->
+                          </legend>
+                          <textarea class="openTextBox__textArea" rows="3" name="answerArea" placeholder="Type your answer here." aria-label="Type your answer here.">&lt;!----&gt;&lt;!----&gt;</textarea>
+                          </fieldset>
+                      </div>
+                      <div tabindex="0" class="openTextBox__answerText answergray  hide">
+                        <!--?lit$3591490943$-->
+                      <!--?lit$3591490943$--><p class="BodyTextL50Answer"><span class="AnswerGray"><span style="border:none"><span style="border:none">Tailgating is when an attacker who lacks the proper authorization follows a victim with authorized credentials through a door or other secure building access point into a restricted area.</span></span></span><spanclass=answergray><span style="border:none"><span style="border:none"></span></span></spanclass=answergray></p>
+                    </div>
+
+                      <div class="btn__container">                        
+                        <button class="btn-text openTextBox__showButton show-answer show"><!--?lit$3591490943$-->Show Answer</button>     
+                        <button class="btn-text openTextBox__hideButton hide-answer hide"><!--?lit$3591490943$-->Hide Answer</button>                    
+                      </div>
+                      <!--?lit$3591490943$--><!--?-->
+                  </div>
+              </div>
+            </div>
+          </div>
+        
+      <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></opentextbox-view><!---->
+                            </div>                     
+                    </div>
+                </div>
+            <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></block-view>
+                                <!----><!---->
+                                    <block-view modelid="ac98da88-b197-412e-b0e9-d1e1f9d6dc35" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme" sgpulse-type="block" style="width: 7.14286%;"><!---->
+                
+                <div data-socialgoodpulse-id="ac98da88-b197-412e-b0e9-d1e1f9d6dc35" class="ac98da88-b197-412e-b0e9-d1e1f9d6dc35 block  ">
+                    <div class="block__inner">    
+                    <base-view type="block" modelid="ac98da88-b197-412e-b0e9-d1e1f9d6dc35" model="[object Object]" customclass="" lowercase_component="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="block__header-wrapper  ">
+        <div class="block__header ">
+          <div class="block__header-inner ">
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                        <div class="component__container">                            
+                                <!--?lit$3591490943$--><!----><opentextbox-view modelid="b422e9ae-2788-4a30-9c3d-e976f25fc592" class="is-full" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme" sgpulse-type="component"><!---->
+        <div class="component">
+          <div class="component__inner openTextBox__inner">
+            <div data-socialgoodpulse-id="b422e9ae-2788-4a30-9c3d-e976f25fc592" class="component opentextbox b422e9ae-2788-4a30-9c3d-e976f25fc592  is-undefined   ">
+              <div class="component__header-container">
+                <div data-socialgoodpulse-id="b422e9ae-2788-4a30-9c3d-e976f25fc592" class="opentabletextbox ">
+                  <base-view type="component" lowercase_component="openTextBox" model="[object Object]" customclass="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="component__header-wrapper  ">
+        <div class="component__header openTextBox__header">
+          <div class="component__header-inner openTextBox__header-inner">
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                </div>
+              </div>
+                  <div class="component__widget openTextBox__widget question-container">
+                      <!--?lit$3591490943$--> <div class="openTextBox__preText"><!--?lit$3591490943$--><p class="BodyTextL25">Give three ways to prevent social engineering attacks?</p></div>                         
+      
+                      <div class="openTextBox__textArea-container">
+                          <fieldset class="openTextBox__fieldset" tabindex="0">
+                          <legend class="openTextBox__legend">
+                            <!--?lit$3591490943$--><!--?lit$3591490943$-->Answer Area<!--?-->
+                          </legend>
+                          <textarea class="openTextBox__textArea" rows="3" name="answerArea" placeholder="Type your answer here." aria-label="Type your answer here.">&lt;!----&gt;&lt;!----&gt;</textarea>
+                          </fieldset>
+                      </div>
+                      <div tabindex="0" class="openTextBox__answerText answergray  hide">
+                        <!--?lit$3591490943$-->
+                      <!--?lit$3591490943$--><p class="BodyTextL50Answer"><span class="AnswerGray"><span style="border:none"><span style="border:none"></span></span></span></p><p>Think before you act - Never share personal information over the phone, email, or on unsecure websites. Do not click on links, download files, or open email attachments from unknown senders.</p><p>Stay aware of your surroundings – Be skeptical of links to web forms that request personal information, even if the email appears to come from a legitimate source. Never click on or enter sensitive information into a pop-up.</p><p>Keep your accounts and devices safe - Use antivirus software, and spam filters, and update and patch your devices regularly.</p><span class="AnswerGray"><span style="border:none"><span style="border:none"></span></span></span><p></p>
+                    </div>
+
+                      <div class="btn__container">                        
+                        <button class="btn-text openTextBox__showButton show-answer show"><!--?lit$3591490943$-->Show Answer</button>     
+                        <button class="btn-text openTextBox__hideButton hide-answer hide"><!--?lit$3591490943$-->Hide Answer</button>                    
+                      </div>
+                      <!--?lit$3591490943$--><!--?-->
+                  </div>
+              </div>
+            </div>
+          </div>
+        
+      <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></opentextbox-view><!---->
+                            </div>                     
+                    </div>
+                </div>
+            <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></block-view>
+                                <!----><!---->
+                                    <block-view modelid="e40adcf3-1946-480d-8cc9-d3145b225ae0" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme" sgpulse-type="block" style="width: 7.14286%;"><!---->
+                
+                <div data-socialgoodpulse-id="e40adcf3-1946-480d-8cc9-d3145b225ae0" class="e40adcf3-1946-480d-8cc9-d3145b225ae0 block  ">
+                    <div class="block__inner">    
+                    <base-view type="block" modelid="e40adcf3-1946-480d-8cc9-d3145b225ae0" model="[object Object]" customclass="" lowercase_component="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="block__header-wrapper  ">
+        <div class="block__header ">
+          <div class="block__header-inner ">
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                        <div class="component__container">                            
+                                <!--?lit$3591490943$--><!----><text-view modelid="6de02b51-6b9f-4ecf-b038-43bf8d6ff8a5" class="is-full" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme" sgpulse-type="component"><!---->
+        <div class="text-inner component__inner">
+            <div class="component__header-container">
+                <div data-socialgoodpulse-id="6de02b51-6b9f-4ecf-b038-43bf8d6ff8a5" class="component text 6de02b51-6b9f-4ecf-b038-43bf8d6ff8a5  is-full   ">
+                    <base-view type="component" lowercase_component="text" model="[object Object]" customclass="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="component__header-wrapper  ">
+        <div class="component__header text__header">
+          <div class="component__header-inner text__header-inner">
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+      <div class="component__content">
+        <div tabindex="0" class="component__body text__body">
+          <div class="component__body-inner text__body-inner"><!--?lit$3591490943$--><h2>Part 2. Create a Cybersecurity Awareness Poster</h2> <p>Use PowerPoint to create a poster that will make others aware of the different social engineering techniques used to gain unauthorized access to an organization or the organization’s data.</p> <p>Pick from: Baiting, Shoulder Surfing, Pretexting, Phishing, Scareware, Ransomware, Tailgating, or Dumpster Diving.</p> <p>The poster should depict the techniques used and how users can avoid one of these social engineering attacks. Also include directions on where the poster should be placed within the organization.</p></div>
+        </div>
+      </div>
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                </div>
+            </div>
+        </div>
+
+        <!-- div><div class="component__inner"></div></div -->
+        <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></text-view><!---->
+                            </div>                     
+                    </div>
+                </div>
+            <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></block-view>
+                                <!----><!---->
+                                    <block-view modelid="f321ae88-bbb1-4f65-8497-1d7330fa4fd9" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme" sgpulse-type="block" style="width: 7.14286%;"><!---->
+                
+                <div data-socialgoodpulse-id="f321ae88-bbb1-4f65-8497-1d7330fa4fd9" class="f321ae88-bbb1-4f65-8497-1d7330fa4fd9 block  ">
+                    <div class="block__inner">    
+                    <base-view type="block" modelid="f321ae88-bbb1-4f65-8497-1d7330fa4fd9" model="[object Object]" customclass="" lowercase_component="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="block__header-wrapper  ">
+        <div class="block__header ">
+          <div class="block__header-inner ">
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                        <div class="component__container">                            
+                                <!--?lit$3591490943$--><!----><graphic-view modelid="697f1369-0d79-47be-92ca-60016d737eea" class="is-left" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme" sgpulse-type="component"><!---->
+        <div class="graphic-inner component__inner">
+            <div data-socialgoodpulse-id="697f1369-0d79-47be-92ca-60016d737eea" class="component graphic 697f1369-0d79-47be-92ca-60016d737eea  is-left   ">
+                <div class="component__header-container">
+                    <base-view type="component" lowercase_component="graphic" model="[object Object]" customclass="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+      <div class="component__header-wrapper  ">
+        <div class="component__header graphic__header">
+          <div class="component__header-inner graphic__header-inner">
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+            <!--?lit$3591490943$-->
+          </div>
+        </div>
+      </div>
+    <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></base-view>
+                </div>
+                <div class="component__widget">
+                    <!--?lit$3591490943$-->
+                        <div class="graphic__image-container ">
+                            <img id="graphic__image" aria-hidden="false" tabindex="0" class="graphic__image js-graphic-set-image-src" src="data:image/jpeg;base64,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" data-large="./courses/ff9e491c-49be-4734-803e-a79e6e83dab1/1b5eb37e-2271-5818-b008-642dbae12ddf/en-US/assets/5c4bdbd0aa1949209692b0ae1e7b6d1c.jpg" data-small="./courses/ff9e491c-49be-4734-803e-a79e6e83dab1/1b5eb37e-2271-5818-b008-642dbae12ddf/en-US/assets/5c4bdbd0aa1949209692b0ae1e7b6d1c.jpg" alt="">
+
+                            <!--?lit$3591490943$-->
+
+                        </div>
+                    
+                </div>
+            </div>
+        </div>
+        <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></graphic-view><!---->
+                            </div>                     
+                    </div>
+                </div>
+            <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></block-view>
+                                <!---->
+                            </div>
+                        </div>
+                        <!--?lit$3591490943$-->
+                    </div>
+                </div>
+            </div>
+        <sgpluse-opentextboxcontroller-view modelid="" is-touch="false" fullscreen="true" device="medium" browser="Chrome" os="linux" dir="ltr" location="page" theme="dark" orientation="portrait" themetype="article-base-theme"><!---->
+            <div class="openTextBoxController__button-container">
+                <button tabindex="0" class="btn-text showhidebtn openTextBoxController__showButton show-answer show"><!--?lit$3591490943$-->Show All Answers</button>    
+                <button tabindex="0" class="btn-text showhidebtn openTextBoxController__hideButton hide-answer hide"><!--?lit$3591490943$-->Hide All Answers</button>    
+                <button class="btn-text resetbtn openTextBoxController__resetButton"><!--?lit$3591490943$-->Clear My Responses</button>         
+            </div>
+            <!--?lit$3591490943$--><hr>
+            <!--?lit$3591490943$-->
+                <div class="post-text" tabindex="0">
+                    <!--?lit$3591490943$--><span><span style=" padding-right: 5px; float: left; font-family: arial; font-size: 12px;">© 2017 - 2022 Cisco and/or its affiliates. All rights reserved. Cisco Public</span></span>
+                </div>
+                   
+        <style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style></sgpluse-opentextboxcontroller-view><style id="customCSS">.reduce-margin-top {
+margin-top: calc(4em / 2) !important;
+}
+
+.remove-top-margin {
+margin-top: 0 !important;
+}
+
+.reduce-padding-top {
+padding-top: calc(4em / 2) !important;
+}
+
+.remove-top-padding {
+padding-top: 0 !important;
+}
+
+.increase-margin-top {
+margin-top: calc(4em * 2) !important;
+}
+
+.increase-padding-top {
+padding-top: calc(4em * 2) !important;
+}
+
+.reduce-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-margin {
+margin-bottom: 0 !important;
+}
+
+.background-color-blue {
+background-color: #0d274d;
+}
+
+.background-color-gray {
+background-color: rgb(var(--background-color-2));
+}
+
+.reduce-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.remove-bottom-padding {
+padding-bottom: 0 !important;
+}
+
+.background-color-white {
+background-color: rgb(var(--background-color-3));
+}
+
+.increase-margin-bottom {
+margin-bottom: calc(4em / 2) !important;
+}
+
+.increase-padding-bottom {
+padding-bottom: calc(4em / 2) !important;
+}
+
+.graphic-component-aside-content {
+display: flex;
+flex-direction: row-reverse;
+}</style><script></script>
+<script>
+    window.addEventListener("load", function () {
+      console.log("loaded");
+      document?.querySelectorAll(".answergray").forEach(function (ele) {
+        ele.classList.add("u-display-none");
+      });
+      document?.querySelectorAll(".hide-answer").forEach(function (ele) {
+        ele.classList.add("u-display-none");
+      });
+      document?.querySelectorAll(".show-answer").forEach(function (ele) {
+        ele.addEventListener("click", function (e) {
+          e.currentTarget.nextElementSibling.classList.remove("u-display-none");
+          e.currentTarget
+            .closest(".question-container")
+            ?.querySelectorAll(".answergray")
+            .forEach(function (ele) {
+              ele.classList.remove("u-display-none");
+            });
+          ele.classList.add("u-display-none");
+        });
+      });
+      document?.querySelectorAll(".hide-answer").forEach(function (ele) {
+        ele.addEventListener("click", function (e) {
+          e.currentTarget.previousElementSibling.classList.remove("u-display-none");
+          e.currentTarget
+            .closest(".question-container")
+            ?.querySelectorAll(".answergray")
+            .forEach(function (ele) {
+              ele.classList.add("u-display-none");
+            });
+          ele.classList.add("u-display-none");
+        });
+      });
+      let event = new Event("click", {
+        bubbles: true,
+        cancelable: true,
+      });
+      document
+        ?.querySelectorAll(".openTextBoxController__showButton")
+        .forEach(function (ele) {
+          ele.addEventListener("click", function (e) {
+            e.currentTarget.nextElementSibling.classList.remove("u-display-none");
+            ele.classList.add("u-display-none");
+            document?.querySelectorAll(".show-answer").forEach(function (ele) {
+              ele?.dispatchEvent(event);
+            });
+          });
+        });
+
+      document
+        ?.querySelectorAll(".openTextBoxController__hideButton")
+        .forEach(function (ele) {
+          ele.addEventListener("click", function (e) {
+            e.currentTarget.previousElementSibling.classList.remove("u-display-none");
+            ele.classList.add("u-display-none");
+            document?.querySelectorAll(".hide-answer").forEach(function (ele) {
+              ele?.dispatchEvent(event);
+            });
+          });
+        });
+
+      document
+        ?.querySelectorAll(".openTextBoxController__resetButton")
+        .forEach(function (ele) {
+          ele.addEventListener("click", function (e) {
+            document?.querySelectorAll("textArea").forEach(function (ele) {
+              ele.value = "";
+            });
+          });
+        });
+
+      document
+      ?.querySelectorAll('textarea')
+      .forEach(function (ele){
+        ele.defaultValue = ele.defaultValue.replace(/<!--.*?-->/g, '');
+      })
+        let checkButtonLabel = "check_button_label_placeHolder";
+        let hideButtonLabel = "hide_button_label_placeHolder";
+        document?.querySelectorAll(".check__button").forEach(function (ele) {
+        let answerBox = document.querySelector(".check__solution")
+        if (!answerBox.classList.contains("check__hidden")) {
+          answerBox.classList.add("check__hidden");
+          ele.innerText = checkButtonLabel;
+        }
+          ele.addEventListener("click", function (e) {
+            if (answerBox.classList.contains("check__hidden")) {
+              answerBox.classList.remove("check__hidden")
+              ele.innerText = hideButtonLabel;
+            } else {
+              answerBox.classList.add("check__hidden")
+              ele.innerText = checkButtonLabel;
+            }
+          })
+        })
+    });
+  </script>
+  </body></html>
