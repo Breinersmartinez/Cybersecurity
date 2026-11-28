@@ -34,6 +34,7 @@ Esta carpeta **no repite teoría**: cada fase enlaza a las notas que ya tienes e
 | [`08-plataformas-de-practica.md`](08-plataformas-de-practica.md) | TryHackMe, PortSwigger, Packet Tracer, OverTheWire y más | referencia |
 | [`09-certificaciones.md`](09-certificaciones.md) | Security+, Network+, CCNA, ISC2 CC: versiones, costos y en qué orden | referencia |
 | [`10-seguimiento-semanal.md`](10-seguimiento-semanal.md) | Plantilla semanal, checklist de hitos y cómo documentar en GitHub | referencia |
+| [`11-plan-ccna-3-meses.md`](11-plan-ccna-3-meses.md) | Plan intensivo de 13 semanas para la CCNA, 4 labs en GitHub y búsqueda de empleo en soporte/NOC | 3 meses (dic 2026 - feb 2027) |
 
 ## Mapa general
 
@@ -53,6 +54,10 @@ Mes:   1    2    3    4    5    6    7    8    9    10   11   12
 2. **F4** es tu ventaja: eres desarrollador. Aquí aprendes más rápido que alguien que viene de soporte.
 3. **F5** cierra los huecos (defensa, gestión de riesgo, logs) y termina con **Security+**.
 4. **F6** depende de qué trabajo quieras como plan B. Ver [`09-certificaciones.md`](09-certificaciones.md).
+
+> **Plan actual (dic 2026 - feb 2027):** se adelanta el camino de redes con el
+> [plan de 3 meses para la CCNA](11-plan-ccna-3-meses.md). Absorbe la fase 2,
+> usa Wireshark y nmap de la fase 3 y pausa las fases 4 y 5 hasta el examen.
 
 ## Idea general en una frase
 
