@@ -1,0 +1,22 @@
+Este video es una descripción general
+del laboratorio, administración de riesgos.
+Antes de comenzar esta práctica de laboratorio, necesitará acceso a Internet
+para poder abrir un sitio web vinculado.
+Evaluación y priorización de riesgos
+son parte de las responsabilidades de un administrador de red.
+Esta práctica de laboratorio le enseña a evaluar
+y responder a los riesgos de seguridad de la red.
+Estos son los objetivos de esta práctica de laboratorio.
+En la primera parte, describirá ejemplos de administración de riesgos
+asociados a amenazas específicas
+a la información o los sistemas de información de la organización.
+Explorará los niveles de administración de riesgos,
+incluidas la negligencia, el debido cuidado y la debida diligencia.
+En la segunda parte, aprenderá sobre
+términos y conceptos de administración de riesgos comúnmente utilizados.
+Utilizará un caso de estudio para determinar vulnerabilidades,
+impactos en la organización,
+y las contramedidas que deben tomarse tras una amenaza.
+En la tercera parte, usted enmarcará, evaluará,
+responderá a y monitoreará el riesgo.
+Espero que lo hayan disfrutado.

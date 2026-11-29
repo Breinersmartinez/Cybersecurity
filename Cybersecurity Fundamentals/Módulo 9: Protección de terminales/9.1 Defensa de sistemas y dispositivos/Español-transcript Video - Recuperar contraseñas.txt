@@ -1,0 +1,84 @@
+En su laboratorio CSE, VM, 
+hay cuatro cuentas de usuario. 
+Alice, Bob Eve y Eric 
+también hay una cuenta de superusuario Cysco, 
+las cuentas de usuario y la VM 
+no están diseñadas para ser seguras, 
+ya que la VM es un entorno de prueba aislado 
+y no está diseñada para aplicaciones del mundo real. 
+En este laboratorio, Recupere su contraseña 
+utilizará John the Ripper, 
+una herramienta de recuperación 
+de contraseñas de código abierto 
+para recuperar las contraseñas de las cinco cuentas. 
+El primer paso es iniciar la
+ VM del laboratorio de CSE. 
+Haga doble clic 
+en el icono de la terminal 
+para abrir una nueva terminal. 
+Aumente el tamaño. 
+El segundo paso es combinar las contraseñas 
+y los nombres de usuario en un archivo de texto. 
+Ingrese el siguiente comando para cambiar 
+al directorio donde se encuentra John the Ripper. 
+CD downloads 
+John 
+Run 
+Use el comando end shadow para 
+combinar el archivo de contraseña 
+y el archivo shadow en un nuevo archivo 
+llamado my password. 
+Aplicar la contraseña de superusuario contraseña 
+para Cisco 
+El paso tres es ejecutar John the ripper para 
+recuperar las contraseñas. 
+Para ver que las contraseñas aún 
+no están recuperadas o descifradas.
+Introduzca el comando 
+John con la opción show para mi archivo de contraseñas 
+Puede ver aquí 
+que aún no se han descifrado contraseñas. 
+Aún quedan cinco contraseñas por descifrar. 
+Por defecto, 
+John the Ripper usa un diccionario predefinido llamado 
+password.lst 
+Sin embargo, también puede buscar 
+y descargar listas de contraseñas adicionales 
+en el símbolo del sistema, 
+ingrese el siguiente comando para 
+recuperar las contraseñas almacenadas 
+en mi archivo de contraseñas. 
+Puedes ver que John the Ripper 
+descifra las contraseñas muy rápido. 
+Vuelva a ingresar el comando John show my password 
+nuevamente, para ver 
+que las contraseñas ahora están descifradas. 
+El cuarto paso es cambiar la contraseña de un usuario 
+a una versión más segura e intentar recuperarla. 
+Puede crear su propia contraseña segura 
+o usar un generador de contraseñas en línea 
+para crear una. 
+Busquemos un generador de contraseñas ahora. 
+Usaré Last Pass y Last Lass generó una contraseña 
+con 12 caracteres de longitud 
+y mayúsculas, minúsculas, números 
+y símbolos, todos los caracteres. 
+Copiaré esta contraseña. 
+Ahora cambiemos la contraseña de Eric 
+a nuestra nueva contraseña segura. 
+Y hemos cambiado la contraseña con éxito. 
+Verifiquemos la seguridad 
+de esta contraseña antes de intentar descifrarla. 
+Y usemos este sitio en Security.org 
+Pegue la contraseña 
+y dice 6,000 años, que es suficiente. 
+Necesitamos ejecutar el comando 
+sin sombrear nuevamente y veamos 
+la lista de contraseñas, mostremos mi contraseña 
+y podemos ver 
+que hay cuatro contraseñas descifradas y una restante. 
+Hagamos correr a John de nuevo. 
+Y podemos sentarnos aquí por bastante tiempo, 
+pero sabemos que tomará 6,000 años por lo menos 
+Así que dejemos John 
+Sessiones abortado

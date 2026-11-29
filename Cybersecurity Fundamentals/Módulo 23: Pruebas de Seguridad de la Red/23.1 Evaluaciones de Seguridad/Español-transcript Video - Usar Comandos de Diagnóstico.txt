@@ -1,0 +1,240 @@
+En esta actividad de Packet Tracer,
+usar comandos de diagnóstico,
+utilizará varios comandos para recopilar información del dispositivo
+y solucionar problemas de configuración del dispositivo
+y problemas de conectividad.
+La información del dispositivo incluye la dirección IP,
+la puerta de enlace predeterminada y la configuración del servidor DNS.
+Estas configuraciones son fundamentales para habilitar un dispositivo
+para comunicarse en redes y conectarse a Internet.
+Primera parte, recopile la configuración del dispositivo del usuario final.
+En esta parte, documentará la configuración de la dirección IP
+para dispositivos finales.
+El primer paso es documentar la configuración de la dirección IP
+para HQ-Laptop-1.
+La actividad se abre en el clúster de HQ.
+El armario de cableado es el chasis negro alto
+en la esquina inferior izquierda del primer piso.
+Ubique todos los dispositivos en el primer piso.
+PC1,
+PC2,
+PC3,
+PC4,
+la impresora del primer piso,
+y HQ-Laptop-1.
+clic HQ-Laptop-1, desktop tab, Command Prompt.
+Ingrese el comando ipconfig
+para descubrir información básica de direccionamiento IP.
+Tenemos una dirección IP, 192.168.50.2
+documentar la dirección IP.
+Tenga en cuenta que la dirección del servidor DNS no aparece,
+porque el comando básico de configuración de IP no lo muestra.
+Ingrese el comando ipconfig /all
+para ver la dirección del servidor DNS.
+El servidor DNS es 10.2.0.125.
+El segundo paso es documentar la configuración de la dirección IP para Net-Admin.
+Haga clic en el armario de cableado, Net-Admin,
+desktop tab, Command Prompt.
+Ingrese el comando ipconfig / all
+y documentar su configuración de dirección IP
+en la interfaz fastethernet0.
+Entonces, la dirección IP 192.168.99.9
+con una máscara de subred de 255.255.255.0,
+puerta de enlace predeterminada de 192.168.99.1,
+y el servidor DNS 10.2.0.125.
+Segunda parte, recopile información sobre los dispositivos de red.
+En esta parte, documentará la información
+sobre el enlace al ISP.
+Luego documentará la información de direccionamiento IP
+para todos los dispositivos finales en HQ,
+y descubrirá que los dispositivos pertenecen
+a diferentes redes de área local virtual o VLAN.
+El primer paso es recopilar información de conexión de red
+sobre el enlace entre HQ e ISP.
+En el rack izquierdo del armario de cableado, haga clic en la pestaña CLI de HQ-Edge.
+Pulse Intro para obtener el indicador de HQ-Edge,
+y luego ingrese el comando enable.
+Ingrese el comando show ip route
+y canalizarlo con begin Gateway.
+Tenga en cuenta que la dirección IP de la puerta de enlace predeterminada
+o gateway de último recurso son todos ceros o una ruta de cuatro por cero.
+Esto significa que no hay una dirección IP de siguiente salto
+configurada explícitamente.
+Puede verificar esto en la configuración en ejecución.
+Ingrese el comando running-config
+y canalizarlo con being ip route
+Tenga en cuenta que la ruta predeterminada
+está configurado con gigabitethernet0/0/0
+como interfaz de salida, en lugar de una dirección IP.
+Usemos Cisco Discovery Protocol o CDP
+para descubrir la dirección IP del enrutador del siguiente salto
+y canalizarlo con G0/0/0 interface
+Ingrese el comando show cdp neighbors detailed.
+Aquí está la interfaz G0/0/0,
+tenga en cuenta que 10.0.0.49 es la dirección IP del siguiente salto
+para el tráfico que sale de esta interfaz.
+Otra información interesante en la salida
+incluye el puerto HQ-Edge
+está conectado al router del ISP,
+gigabitethernet1/0 y la versión de IOS en ejecución
+en el router ISP, IOS PT1000.
+Haga ping a la dirección del router ISP.
+Introduzca el comando show arp.
+Este comando mostrará la dirección MAC
+de la interfaz G0/1 en el router ISP.
+Cierre HQ-Edge y salga del armario de cableado.
+El segundo paso es recopilar información de conexión de red
+sobre los dispositivos y la sede central.
+Necesita recopilar la información de direccionamiento IP
+para todos los dispositivos en el primer piso.
+Utilice cualquier método que desee para hacerlo.
+incluyendo el comando ipconfig
+para documentar las direcciones IPv4
+y las gateways predeterminadas, y complete esta tabla.
+Ya los tengo enumerados aquí.
+Sin embargo, sus direcciones IP pueden ser diferentes
+según la asignación de DHCP al dispositivo.
+PC-1 está aquí,
+puede usar la herramienta de configuración de IP para documentar esto,
+o, por supuesto, ipconfig.
+Para la impresora,
+puede mover el mouse sobre la impresora
+para ver la dirección IP o puede hacer clic en ella.
+Elija la ficha de configuración wireless0
+y vea la configuración de IP aquí.
+El gateway predeterminado para la impresora se muestra en la configuración.
+Para PC1-1, ingrese el comandoenter the arp -a
+dentro del Command Prompt.
+Observe que no se encuentran entradas de ARP
+porque la PC1-1 aún no ha enviado tráfico.
+Utilice el comando ping para hacer ping a los demás dispositivos en el piso uno.
+Re-ingrese el comando arp -a
+Observe que ahora la tabla ARP tiene la dirección IP
+y dirección MAC o dirección física
+del gateway predeterminado y la PC1-2.
+No hay entradas para los otros dispositivos en la tabla
+porque están en redes separadas.
+Pings de la red 192.168.10.0 a otras redes VLAN
+primero tendrían que pasar por el gateway predeterminado.
+La tabla ARP solo contiene la información
+sobre los dispositivos dentro de la misma LAN o VLAN.
+Para encontrar la ruta que toma un paquete para llegar al servidor DNS,
+introduzca el comando traceroute 10.2.0.125.
+Observe que hay dos routers entre PC1-1
+y el servidor DNS 192.168.10.1,
+el router de gateway predeterminado, y 10.0.0.49.
+Tercera parte, diagnosticar el problema de conectividad.
+En esta parte, utilizará una variedad de comandos de diagnóstico
+y técnicas.
+Utilizará el comando nslookup para consultar un servidor DNS
+y solucionar problemas de una base de datos DNS.
+Luego diagnosticará por qué falla un ping.
+pero el acceso web es exitoso.
+Por último, utilizará el comando netstat
+para descubrir qué puertos están escuchando en el dispositivo de destino.
+El primer paso es probar una URL para investigar un problema de conectividad.
+En PC-1, cierre el símbolo del sistema
+y luego haga clic en navegador web.
+Introduzca la URL test.ptsecurity.com.
+Observe que el mensaje, host name unresolved
+aparece.
+Ingrese la dirección IP 192.168.75.2.
+Observe que ahora aparece la página web.
+La PC no puede resolver el nombre de dominio para la dirección IP,
+pero si ingresa la dirección IP directamente,
+entonces no es necesaria una resolución de nombre.
+El segundo paso es usar el comando nslookup para verificar el servicio DNS.
+Cierre el navegador web y luego haga clic en Símbolo del sistema (Command Prompt)
+Ingrese el comando ping test.ptsecurity.com.
+Observe que el mensaje le indica
+que el nombre no se pudo resolver.
+Esto indica que no hay entrada de DNS en la base de datos
+del servidor DNS.
+Ingrese el comando nslookup test.ptsecurity.com.
+Esto valida que falta la entrada del nombre de dominio,
+y que 10.2.0.125 es el servidor DNS predeterminado.
+El comando nslookup
+admite el uso de servidores DNS alternativos.
+Introduzca el nslookup/? para conocer las opciones disponibles
+para el comando en Packet Tracer.
+Utilizaremos esta opción,
+solo busquen hosts usando el servidor DNS
+con la dirección IP A.B.C.D
+Especifiquemos 192.168.99.3 como servidor DNS
+queremos que la PC1-1 la use para nslookup.
+Tenga en cuenta que Packet Tracer puede tardar varios segundos en converger.
+Y ahora tenemos una respuesta.
+Anteriormente, cuando ingresábamos el nombre de dominio,
+la PC intentó resolverlo a través del servidor DNS predeterminado,
+que no tenía una entrada de DNS para test.ptsecurity.com.
+El paso tres es usar la salida del comando ping
+para diagnosticar problemas de conectividad.
+Ingrese el comando ping mail.cybercloud.com.
+El ping expira,
+pero sabemos que no es un problema de DNS
+porque la primera línea de la salida
+muestra que la PC1-1 recibió una dirección IP
+para el nombre de dominio del servidor DNS.
+El ping falló posiblemente porque el host está inactivo,
+o los mensajes ICMP están deshabilitados en el host.
+Ingrese el comando ping www.ptsecurity.com.
+Esta vez, obtenemos un poco más de información,
+el mensaje destination host unreachable,
+que generalmente indica que hay un firewall
+bloqueando los pings
+Cierre el símbolo del sistema, abra el navegador web,
+y luego navegue a www.ptsecurity.com.
+Tenga en cuenta que la página web se muestra bien
+indicando que el host es accesible a través de HTTP,
+pero no responderá a los mensajes de la ICMP.
+El paso cuatro es usar el comando netstat
+para encontrar puertos activos y de escucha.
+Cierre el navegador web y vuelva a abrir el símbolo del sistema.
+Voy a hacer clic en la parte superior para que esta ventana permanezca en la parte superior.
+En HQ, haga clic en el armario de cableado.
+Del rack derecho,
+haga clic en el servidor FTP, pestaña de escritorio, símbolo del sistema.
+Organiza PC1-1 y la venata del servidor FTP
+para que estén uno al lado del otro como yo aquí.
+Desde la ventana PC1-1, ingrese el comando netstat.
+Este comando muestra información
+sobre los puertos activos y de escucha.
+Tenga en cuenta que actualmente no hay conexiones.
+Desde el servidor FTP, ingrese el comando netstat.
+Tenga en cuenta que algunos puertos aparecen como cerrados.
+El puerto 25 es un protocolo de transferencia de correo simple o SMTP,
+el puerto 110 es la versión tres del protocolo de oficina de correos
+POP3
+y el puerto 8443 es para la administración de máquinas virtuales
+dentro de Packet Tracer
+En el servidor FTP, ingrese el comando ipconfig
+para determinar su dirección IP.
+192.168.75.2.
+Desde PC1-1, inicie una sesión FTP con el servidor FTP.
+En el servidor FTP, ingrese el comando netstat.
+Tenga en cuenta que ahora hay una sesión establecida para el puerto 21,
+que es el control de FTP.
+Autenticarse con el nombre de usuario bob y la contraseña cisco.
+Los próximos pasos deben realizarse muy rápidamente.
+para ver el cierre de las sesiones en el servidor FTP.
+Desde PC1-1, ingrese el comando put sample2.txt
+y luego rápidamente en el servidor FTP,
+vuelva a ingresar el comando netstat.
+Si lo hace lo suficientemente rápido,
+verá que la conexión TCP se cierra para la carga del archivo.
+Esta es la sesión para cargar el archivo y se está cerrando.
+Espere unos segundos y luego ingrese el comando netstat nuevamente
+para ver que la conexión se ha ido.
+Desde PC1-1, ingrese el comando exit
+Desde el servidor FTP, ingrese el comando netstat nuevamente
+para ver que la conexión ahora esta cerrada.
+Desde PC1-1, cierre el símbolo del sistema
+y abra el navegador web.
+Vaya a 192.168.75.2.
+Desde el servidor FTP, ingrese el comando netstat nuevamente.
+Observe que una conexión TCP al puerto 80 para HTTP está cerrada.
+El host 192.168.10.2 realizó una solicitud de página web,
+y después de que se transmitió la página web,
+se cerró la conexión TCP.
+Así concluye esta actividad de Packet Tracer,
+utilizar comandos de diagnóstico.

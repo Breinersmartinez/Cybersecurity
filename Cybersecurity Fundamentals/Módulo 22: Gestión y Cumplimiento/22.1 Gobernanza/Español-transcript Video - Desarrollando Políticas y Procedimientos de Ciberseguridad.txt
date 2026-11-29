@@ -1,0 +1,46 @@
+En este laboratorio, aprenderá sobre
+la diversa documentación necesaria
+para una política de seguridad de la información.
+Contiene un escenario sobre una empresa ficticia
+se llama Acme Healthcare.
+Políticas de seguridad de la información
+son componentes importantes de la administración de redes.
+Contar con buenas políticas y procedimientos
+ayudará a su organización a evitar muchos problemas de seguridad,
+y correjir rápidamente lo que ocurre.
+Antes de comenzar este laboratorio, necesitará acceso a Internet,
+para poder abrir sitios web,
+reproducir video y ver los documentos que se enumeran aquí.
+Estos son los objetivos del laboratorio.
+En la primera parte, leerá el escenario
+sobre Acme Healthcare.
+Han sufrido varias violaciones de datos
+en los últimos cinco años.
+Un contratista de ciberseguridad realizó una auditoría
+y encontró 15 vulnerabilidades diferentes
+en los sistemas de Acme Healthcare.
+También verá el video de la política de seguridad de la información
+para obtener más información sobre los documentos de políticas de seguridad de la información.
+En la segunda parte, investigará
+los tipos de vulnerabilidades enumeradas
+para determinar cuáles representan la mayor amenaza.
+Abrirá el enlace de las principales vulnerabilidades
+de seguridad informática para obtener más información.
+Según su investigación,
+enumerará los cinco hallazgos principales de la auditoría de seguridad
+que Acme debe abordar,
+comenzando por la mayor vulnerabilidad.
+En la tercera parte, creará
+una politica de seguridad de la informacion
+usando las plantillas del enlace de plantillas
+de políticas de seguridad de la información como guía.
+Luego creará un conjunto de instrucciones paso a paso
+para respaldar su nueva política.
+En la cuarta parte, creará un plan de implementación y
+difusión de la política de seguridad de la información.
+Utilizará los enlaces que haya abiertos
+en partes previas del laboratorio.
+Documentará la información requerida
+para crear un plan de implementación y difusión
+de la política de seguridad de la información.
+Espero que lo hayan disfrutado.

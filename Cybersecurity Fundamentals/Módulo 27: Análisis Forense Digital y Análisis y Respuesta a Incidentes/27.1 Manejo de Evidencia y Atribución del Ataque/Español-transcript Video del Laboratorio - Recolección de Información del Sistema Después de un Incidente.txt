@@ -1,0 +1,116 @@
+Cuando ocurre un incidente,
+la organización debe saber cómo responder.
+Una organización necesita desarrollar un plan de respuesta a incidentes
+y armar un Equipo de Respuesta a Incidentes de Seguridad Informática,
+CSIRT, para administrar la respuesta.
+En este laboratorio, Recopilar Información del Sistema Después de un Incidente,
+recopilará información del sistema y revisará los registros
+después de que se haya producido un incidente.
+Realizar estas tareas inmediatamente después del incidente
+es importante porque los datos que residen en la RAM
+desaparecerán cuando se apague el sistema.
+El primer paso es abrir una ventana de terminal en CSB LABVM.
+Aumentaré el tamaño para que sea más fácil de ver.
+El segundo paso es recopilar información volátil
+del sistema comprometido.
+La información volátil es información
+que se almacena actualmente en la RAM.
+Esta información se perdería
+si el sistema afectado se cerró antes de tiempo.
+En este paso, creará un archivo llamado report.txt
+que incluye una variedad de información del sistema
+que pueden utilizarse para el análisis de incidentes.
+Este informe puede transferirse a una unidad USB, enviarse por correo electrónico,
+o cargarlo en un servidor en la nube,
+o almacenarlo de alguna otra manera para preservar la información.
+Luego, el sistema afectado puede apagarse.
+Cambie al usuario root con el comando sudo su.
+Introduzca password como la contraseña de raíz
+Ingrese el comando echo,
+y luego especifique un encabezado
+para un archivo recién creado denominado report.txt.
+Ingrese el comando cat para ver el archivo.
+Ingrese el comando date
+y redirija la fecha y la marca de hora
+al archivo report.txt.
+Asegúrese de utilizar el corchete angular doble
+para agregar la fecha y la hora al archivo report.txt.
+De lo contrario, reemplazará el contenido anterior.
+Para documentar mejor el contenido almacenado
+en el archivo report.txt, utilizaremos el comando echo
+para agregar subtítulos en todo el informe.
+Para este subencabezado, utilizaremos la fecha y la hora de inicio.
+Ingrese el comando uname para imprimir la información del sistema.
+Use la opción A para agregar toda la información del sistema
+al archivo report.txt.
+Ingrese el comando ifconfig -a
+to append all network interface information
+to the report.txt file.
+El comando netstat
+puede recopilar todas las estadísticas de la red.
+Ingrese el comando con las opciones
+para recopilar datos en todos los sockets.
+La opción a
+Direcciones IP en lugar de nombres de dominio, la opción n,
+e información relacionada con los elementos de red, la opción o.
+Agregue la salida al archivo report.txt.
+El comando ps reporta una foto
+de los procesos actuales que se ejecutan en el sistema.
+Ingrese el comando con las opciones axu
+para enumerar todos los procesos que se ejecutan en el sistema.
+La opción a y la opción x,
+y en un formato orientado al usuario, la opción u.
+Agregue la salida al archivo report.txt.
+El comando route enumera la tabla de enrutamiento
+actualmente utilizada por el sistema.
+Ingrese el comando con la opción n para listar las direcciones IP
+en lugar de intentar determinar los nombres de host.
+Agregue la salida al archivo report.txt.
+Ingrese el comando date nuevamente para agregar la fecha
+y marca de hora al final del archivo
+para completar el informe.
+Utilice el comando cat
+y canalice la salida con el comando less
+para revisar el informe.txt una página o una línea a la vez.
+Presione la barra espaciadora para desplazarse hacia abajo por página,
+o presione la tecla Intro para desplazarse hacia abajo una sola línea.
+Escriba q cuando hayan terminado.
+El tercer paso es analizar diferentes archivos de registro
+y aprender su importancia.
+Además de capturar la información almacenada en la RAM,
+el sistema también mantiene una variedad de registros
+que debe revisar después de un incidente.
+Estos archivos de registro también se pueden agregar
+a su archivo report.txt,
+o almacenarlos por separado del sistema
+en caso de que sea necesario borrar el sistema.
+Registros de interés particular
+incluyen el registro de autenticación, el registro de btmp y el registro de wtmp.
+Podemos ver todos los registros almacenados en esta VM
+en el directorio de registro.
+De particular interés para esta práctica de laboratorio es el registro de autenticación,
+que registra la información de autorización del sistema,
+el registro btmp, que registra los intentos fallidos de inicio de sesión,
+y el registro de wtmp,
+que registra quién está conectado actualmente al sistema.
+Use el comando cat para ver el registro de autenticación
+y canalizarlo con el comando less.
+Presione la barra espaciadora para desplazarse hacia abajo por una página,
+o presione Intro para desplazarse hacia abajo una sola línea.
+Escriban q cuando haya terminado.
+Su salida se verá diferente a la que se muestra aquí.
+Este registro debe contener toda la autenticación y
+información de autorización que se haya creado
+en su VM.
+El último comando muestra una lista
+de los últimos usuarios conectados.
+Introduzca el comando con la opción f para especificar el archivo de registro.
+El archivo de registro btmp muestra intentos de inicio de sesión fallidos.
+Su salida será diferente.
+Este informe muestra
+que no hubo intentos fallidos de inicio de sesión
+desde que esta VM se instaló por primera vez.
+Ingrese el último comando nuevamente, especificando el archivo wtmp
+para mostrar quién está conectado actualmente al sistema.
+Su salida será diferente.
+Ingrese el comando de salida para volver al usuario de Cisco.

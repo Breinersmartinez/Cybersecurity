@@ -1,0 +1,191 @@
+En esta actividad de Packet Tracer,
+Investigar la recuperación ante desastres,
+hará una copia de respaldo de los archivos de configuración del switch,
+reemplazará un switch fallado por uno nuevo,
+y luego restaurará las operaciones de red
+mediante la aplicación de la configuración respaldada
+del switch fallido al nuevo switch.
+Los archivos de configuración de copia de seguridad
+se guardan en un servidor
+TFTP
+Debe restaurar los archivos guardados
+del servidor TFTP,
+poner en línea el switch de reemplazo
+con el menor tiempo de inactividad posible.
+Esta actividad se abre en el armario de cableado de la sede.
+Aunque puede salir del armario de cableado,
+todas las tareas de esta actividad
+ocurrirán dentro del armario de cableado.
+El cambio al modo lógico está deshabilitado.
+Primera parte, revise la configuración de un switch.
+En esta parte,
+revisará y documentará la configuración actual
+del switch MDF-1 en el armario de cableado HQ.
+Esta información será necesaria
+para configurar manualmente un switch de reemplazo,
+y verificar que el nuevo switch funcione como se espera.
+El primer paso es observar el contenido de la NVRAM.
+Haga clic en MDF-1, pestaña CLI y luego presione Intro.
+Introduzca el comando enable
+y luego ingrese el comando dir nvram,
+Esto muestra el contenido de NVRAM.
+Observe que el tamaño del archivo de configuración de inicio
+es de 2,838 bytes,
+Utilizaremos este número para la verificación posterior.
+El segundo paso es documentar las VLAN.
+y otra información de configuración importante,
+ingrese el comando show VLAN,
+note las VLAN 10, 20, 50, 75, 99 y 999.
+Usaremos esta lista de VLAN más adelante para la verificación,
+ingrese el comando show run
+Tenga en cuenta que la dirección IP de la VLAN 99 es 192.168.99.150.
+con una máscara de subred de 24
+Tenga en cuenta que el gateway predeterminado es 192.168.99.1.
+Tenga en cuenta la asignación de la VLAN 75
+a la interfaz F0/1.
+Y observe que GigabitEthernet0/1 está configurado
+con VLAN nativa 99 y en troncal.
+Usaremos esta información más adelante para configurar manualmente
+el switch de reemplazo.
+Segunda parte, copia de seguridad de archivos en un servidor TFTP.
+En esta parte, copiará los archivos de configuración
+para el switch MDF al servidor TFTP.
+A continuación, verificará que los archivos se enumeran
+en el servidor TFTP.
+El primer paso es habilitar el servicio TFTP en el servidor FTP
+en el armario de cableado en el rack derecho
+haga clic en el servidor FTP,
+pestaña del escritorio, símbolo del sistema.
+Ingrese el comando ipconfig.
+Tenga en cuenta que 192.168.75.2 es la dirección del servidor FTP.
+Este servidor también proporciona servicio TFTP.
+Necesitamos activarlo.
+Haga clic en la pestaña de servicios y, a continuación, en servicios, haga clic en TFTP,
+habilitar el servicio TFTP.
+Paso dos, cargue los archivos de configuración vlan.dat y de inicio
+al servidor TFTP.
+Haga clic en MDF-1, haga ping al servidor TFTP para asegurarse
+que tenemos conectividad.
+Ingrese el comando copy flash tftp y especifique vlan.dat
+como el nombre del archivo de origen.
+Introduzca la dirección IP del servidor TFTP,
+ingrese MDF-1_vlan.dat
+para el nombre del archivo de destino.
+El archivo se copió correctamente al servidor TFTP.
+Ingrese el comando copy startup-config tftp
+para copiar la configuración al servidor TFTP.
+Ingrese la dirección IP del servidor TFTP,
+introduzca MDF-1_startup-config
+como nombre de destino,
+la configuración de inicio se copia correctamente
+en el servidor TFTP.
+Paso tres es verificar que los archivos
+están en el servidor TFTP,
+haga clic en servidor FTP en TFTP y despues servicios.
+Verifique que los dos archivos se enumeran en la sección de archivo.
+Si es necesario, actualice la lista de archivos haciendo clic en
+otro servicio y luego hacer clic en el servicio TFTP nuevamente,
+Y ahí están.
+Tercera parte, reemplace un switch fallido.
+Suponga que el switch MDF-1 ha fallado.
+Esto podría deberse a una sobrecarga de energía,
+un chip dañado o algún otro peligro ambiental
+o falla de hardware.
+En esta parte, instalará un switch de reemplazo
+y moverá las conexiones de cable del switch fallado
+al nuevo switch.
+El primer paso es agregar un nuevo switch a la red.
+En la mesa y el armario de cableado localice spare-switch_01,
+haga clic y arrástrelo al estante debajo de HQ-WLC-1,
+haga clic en la pestaña de CLI spare-switch_01 y luego presione enter.
+Introduzca estos comandos para desactivar todas las interfaces.
+El segundo paso es mover las conexiones de cable del interruptor MDF-1
+al nuevo interruptor.
+En la barra de herramientas, haga clic para ampliar varias veces
+hasta que puedan ver fácilmente las conexiones de cables
+tanto para MDF-1 como para el nuevo spare-switch_01.
+Alternativamente, puede hacer clic derecho en cada switch
+y elija inspeccionar el frente.
+Sin embargo, deberá hacerlo cada vez
+que mueva una conexión de MDF-1 a spare-switch_01.
+Déjeme mostrarle lo que quiero decir.
+Ahora tendría que hacerlo otra vez.
+En cambio, amplío este switch en el rack
+para poder ver los dos switches
+sin tener que inspeccionar el frente
+y me aseguro de mover las conexiones de cable
+del mismo puerto en MDF-1 al mismo puerto
+en spare-switch_01.
+Para verificar que los cables estén en los puertos correctos,
+haga clic con el botón derecho en spare-switch_01 y seleccione inspeccionar el frente,
+flote el mouse sobre cada cable y espere
+por la información emergente y luego asegúrese de que las conexiones
+de los cables correspondan con la tabla de sus instrucciones.
+Tengo esa tabla aquí.
+FA0/1 debe estar conectado al servidor FTP,
+FA0/3 debe conectarse
+al servidor RADIUS AAA
+FA0/2 debe conectarse
+al servidor de correo,
+FA0/15 debe estar conectado a la PC de administración de red,
+FA0/19 y FA0/20
+deben estar conectados al switch FL-1,
+FA0/21 y FA0/22
+deben estar conectados al switch FL-2.
+Y, por último, GigabitEthernet0/1
+debe conectarse a HQ-Edge.
+Si no está seguro de si se ha conectado
+todo correctamente,
+haga clic en los resultados de la verificación para ver si todo está calificado correctamente.
+Haga clic con el botón derecho en el rack y elija administrar todos los cables.
+En la barra de herramientas superior, haga clic en restablecer zoom,
+desinstale MDF-1 del rack y colóquelo sobre la mesa.
+Cuarta parte, restaurar las operaciones de red.
+En esta parte, configurará manualmente el nuevo switch
+para que pueda acceder al servidor TFTP.
+Luego copiará los archivos de configuración
+del servidor TFTP al nuevo switch,
+y verificará que el switch funcione como se espera.
+Paso uno, configure spare-switch_01 para acceder a la red,
+para acceder al servidor TFTP a través de la red,
+el switch de repuesto necesitará
+información de la red configurada manualmente.
+Ingrese esta configuración en spare-switch_01
+para conectarlo a la red
+y prepararlo para el acceso al servidor TFTP.
+El segundo paso es probar la conectividad con el servidor TFTP,
+ingrese ping 192.168.75.2 para verificar que spare-switch_01
+puede acceder al servidor TFTP.
+El tercer paso es descargar vlan.dat
+y los archivos de configuración de inicio desde el servidor TFTP.
+Ingrese el comando copy tftp flash,
+especifique la dirección IP del servidor TFTP.
+El nombre del archivo de origen es MDF-1_vlan.dat.
+El nombre del archivo de destino debe ser vlan.dat,
+confirme que desea sobre-escribitr el archivo vlan.dat actual.
+Y el archivo se copia del servidor TFTP.
+Ingrese el comando dir flash para verificar que el archivo vlan.dat
+está en el directorio
+Ingrese el comando copy tftp startup-config,
+especifique la dirección IP del servidor TFTP.
+El nombre del archivo de origen es MDF-1_startup-config.
+El nombre del archivo de destino debe ser startup-config.
+Así que solo presionen Enter,
+ingrese el comando dir nvram para verificar
+el archivo de configuración de inicio ahora está en NVRAM.
+Tenga en cuenta que el tamaño del archivo es de 2,838 bytes.
+El mismo tamaño de archivo que vimos anteriormente en la primera parte.
+Paso cuatro: volver a cargar y verificar el nuevo switch ahora
+tiene la configuración correcta.
+Introduzca el comando reload.
+Cuando se le solicite, ingrese no y confirme la recarga.
+Después de que el switch se vuelva a cargar, revise la configuración,
+el nombre de host ahora es MDF-1,
+ingrese el comando show vlan.
+Verifique que las VLAN que observó
+en la primera parte están configuradas en el nuevo switch.
+Ingrese el comando show ip interface brief,
+y verifique que todos sus puertos físicos conectados estén ahora activos.
+Una última revisión, el porcentaje finalización de la actividad
+debería ser ahora cien por ciento.
+Esto concluye esta actividad, investigar la recuperación tras un desastre.

@@ -1,0 +1,221 @@
+La auditoría de un sistema 
+en busca de posibles errores de configuración 
+o servicios desprotegidos 
+es un aspecto importante del fortalecimiento del sistema. 
+Lynis es una herramienta de auditoría 
+de seguridad de código abierto 
+con un conjunto automatizado de scripts desarrollados 
+para probar un sistema Linux. 
+Lynis realiza un análisis exhaustivo del estado de su sistema. 
+Incluye un informe detallado de vulnerabilidades 
+y acciones recomendadas. 
+En esta práctica de laboratorio, reforzará un sistema Linux, 
+utilizará Lynis para escanear su máquina virtual 
+y luego implementará soluciones para reforzar su sistema. 
+El primer paso es abrir una ventana de terminal en CSE-LABVM, 
+lanzar CSE-LABVM, 
+hacer doble clic en el ícono Terminal para abrir una terminal. 
+Aumentaremos el tamaño, para que sea más fácil de ver. 
+Cambie al directorio de Lynis 
+que se encuentra en la carpeta Descargas 
+y luego ingrese el comando sudo Lynis update info 
+para verificar la información de actualización de Lynis. 
+Introduzca la contraseña, pase la contraseña. 
+Y aquí, puede ver que la versión actual está actualizada 
+a partir de la grabación de este laboratorio, 3.0.3. 
+El tercer paso es ejecutar la herramienta Lynis. 
+Ingrese el comando sudo Lynis auditor como usuario Cisco. 
+La auditoría tardará unos minutos en ejecutarse. 
+Voy a pausar el video. 
+El cuarto paso es revisar los resultados de su escaneo 
+y abordar cualquier advertencia. 
+El informe ha terminado de ejecutarse. 
+Volvamos a la sección de resultados de Lynis 3.0.3, 
+que se encuentra justo aquí. 
+Lo más probable es que sus resultados 
+incluyan estas mismas dos advertencias. 
+También puede recibir otras advertencias. 
+En esta grabación, recibimos sugerencias 
+para abordar 51 problemas adicionales. 
+Investiguemos un poco y descubramos 
+cómo podemos abordar estas dos advertencias. 
+Primero, veamos cómo abordar 
+nuestro informe de paquetes vulnerables. 
+Puede hacer clic derecho en este enlace 
+para abrir el enlace en Firefox. 
+Este informe dice que tenemos paquetes vulnerables 
+y recomienda que ejecutemos estos comandos. 
+Ejecutemos estos dos comandos como ruta 
+para abordar la advertencia de la vulnerabilidad. 
+Presione la tecla Intro, sudo apt get update, 
+contraseña 
+y luego sudo apt get upgrade. 
+En el momento de esta grabación, 
+apt get upgrade quiere actualizar Firefox, 
+así como un par de otros paquetes. 
+Responda sí para continuar. 
+Pausaré el video aquí mientras continúa la actualización. 
+La actualización ha finalizado. 
+Ahora ejecutemos Lynis nuevamente 
+para ver que la advertencia ya no aparece en la lista. 
+Después de que se ejecute la auditoría, regresemos 
+a la sección de advertencia para ver 
+si los paquetes vulnerables se han ido y no es así. 
+Entonces, ejecutemos el comando sudo apt get upgrade 
+nuevamente para ver por qué. 
+Y luego notará que Linux-generic, 
+Linux-headers-generic y Linux-image-generic 
+no se actualizaron. 
+Si realiza una búsqueda de estos, 
+verá que son parte de la distribución. 
+Entonces necesitamos actualizar la distribución 
+para esta versión de Linux.
+Puede ver la versión de Linux 
+ingresando el siguiente comando, 
+uname 
+con las opciones sr. 
+Y vemos que tenemos 5.4.0-67 genérico. 
+Para actualizar el paquete de distribución, ingrese el comando 
+sudo apt get 
+distro upgrade 
+y presione Enter. 
+Observe aquí que se instalarán los siguientes 
+paquetes nuevos y se actualizarán los siguientes paquetes, 
+los mismos que vimos enumerados aquí.
+ Ingrese Y para sí 
+y comenzará la actualización. 
+Después de que finalice la actualización de la distribución, 
+deberá reiniciar 
+para obtener un informe limpio de la auditoría. 
+Escriba sudo reboot 
+y la máquina virtual se cerrará y reiniciará. 
+Después de que la máquina virtual se vuelva a cargar, 
+abra una ventana de terminal nuevamente, 
+cambie el directorio a Lynis 
+y ejecute la auditoría nuevamente. 
+Nuevamente, pausaré el video. 
+Después de que finalice la auditoría, 
+desplácese hacia arriba hasta la sección de advertencia 
+y notará que ya no tenemos una advertencia 
+para paquetes vulnerables. 
+Ahora echemos un vistazo a la segunda advertencia, 
+el módulo iptables está cargado, pero no hay reglas activas. 
+Haga clic derecho en el enlace y ábralo en Firefox. 
+Si nos desplazamos hacia abajo hasta la sección 
+donde dice cómo resolver,
+dice que generalmente este control aparece 
+cuando se carga el módulo de iptables, 
+mientras que no hay reglas de firewall cargadas. 
+Considere apagar el software de firewall por completo o, 
+preferiblemente, rellénelo con una 
+política de firewall adecuada. 
+Vamos a hacer eso. 
+Completemos nuestra máquina virtual 
+con una política de firewall adecuada.
+Iptables es una solución de firewall para Ubuntu Linux. 
+Así que busquemos y cómo para los firewalls de Ubuntu. 
+Ubuntu iptables 
+cómo. 
+Hagamos clic en este enlace 
+y veamos lo que tenemos. 
+Por lo tanto, iptables es un firewall instalado 
+de forma predeterminada 
+en todas las distribuciones oficiales de Ubuntu 
+en las que se encuentra nuestra máquina virtual. 
+Ubuntu viene con ufw, 
+un programa para administrar iptables. 
+Los comandos básicos incluyen el comando sudo iptables -L 
+para enumerar sus reglas actuales en iptables. 
+Echemos un vistazo a lo que tenemos en la máquina virtual. 
+sudo iptables -L 
+y no tenemos reglas especificadas para iptables. 
+Las opciones básicas de iptables se enumeran aquí, 
+excepto rechazar, descartar y registrar. 
+Bien, entonces esta página particular de instrucciones 
+tiene varias entradas de iptables que se recomiendan. 
+Este es para permitir que las sesiones establecidas 
+reciban tráfico. 
+Así que copiemos este comando y póngalo en nuestra VM. 
+Esta regla nos permite establecer sesiones 
+desde la VM a internet, 
+pero no se permitirían sesiones de regreso 
+que no estén establecidas. 
+Permitir el tráfico entrante en puertos específicos. 
+Este es para SSH. Agreguemos eso a nuestra máquina virtual. 
+Podemos comprobar las iptables de nuevo más tarde. 
+Permitamos todo el tráfico web entrante. 
+Ahora que hemos especificado reglas 
+para todo el tráfico que queremos aceptar, 
+bloqueemos el resto del tráfico usando esta regla. 
+Hay esta sección aquí sobre la edición de iptables 
+y especifica que tenemos un problema 
+con este firewall en particular hasta ahora, 
+porque todo el tráfico de bucle invertido se va a denegar 
+y queremos que se acepte el tráfico de bucle invertido, 
+por lo que podemos editar el firewall agregando esta regla. 
+Y la opción -I nos permite insertar una regla 
+en un lugar diferente de la lista en 
+lugar de en la parte inferior 
+y la colocaremos en el primer lugar. 
+Por lo tanto, esta regla se enumeraría primero 
+antes que todas las demás reglas que ya hemos especificado. 
+Así que permita todo el tráfico en el bucle de regreso, 
+peguemos ese 
+y luego ejecutemos nuestro comando 
+sudo iptables list. 
+Y podemos ver 
+que estamos permitiendo todo el tráfico desde cualquier lugar. 
+Esto es para el bucle invertido. 
+Este es para sesiones TCP establecidas. 
+Este es para SSH. 
+Y este es para HTTP. 
+Si usamos la versión detallada del comando, 
+solo agregue una V, podemos ver los puertos que se especifican. 
+Entonces, la interfaz aquí está, 
+para esta primera que ingresamos 
+pero ahora aparece primero. 
+Recuerda que hicimos un inserto 
+y lo pusimos en el primer lugar. 
+Esto es solo para bucle invertido. 
+Y luego, todas estas otras reglas son para cualquier interfaz, 
+ya sea la interfaz de Ethernet 
+o la interfaz de bucle invertido. 
+Volvamos a nuestro cómo y desplácese hacia abajo. 
+Puede configurar el registro más tarde, si lo desea. 
+Pero probablemente deberíamos guardar nuestras iptables. 
+Así que escribamos ese comando en 
+sudo iptables 
+salvar. 
+Recibimos el mensaje de que las iptables están guardadas 
+y la marca de tiempo. 
+Ejecutemos a Lynis de nuevo. 
+Después de que se ejecute el informe, 
+desplácese hacia atrás a la sección de advertencia. 
+Y observe que la advertencia sigue ahí. 
+Dice que no hay reglas activas. 
+Entonces, tal vez nuestro firewall no esté activado. 
+Volvamos al como de iptables
+y desplácese hacia atrás hasta la parte superior 
+donde decía ufw, 
+haga clic en ese enlace. 
+UFW significa firewall sin complicaciones. 
+Y aquí estamos viéndolo en esta sección, 
+habilitar y deshabilitar. 
+Así que sudo ufw enable. 
+También tenemos deshabilitar (disable). 
+También podemos ver el estado de nuestro firewall. 
+Así que hagamos eso primero. Comprobemos el estado. 
+sudo ufw status 
+y dice que está inactivo. 
+Así que vamos a habilitarlo. sudo ufw enable. 
+El firewall está activo y habilitado al iniciar el sistema. 
+Ejecutemos Lynis nuevamente 
+y veamos si nuestra advertencia de iptables desapareció. 
+Una vez finalizada la auditoría, 
+desplácese hacia atrás hasta la parte superior, 
+nuestras secciones de advertencia. 
+Y fíjense, ahora recibimos el mensaje, 
+genial, sin advertencias. 
+Todas nuestras advertencias han sido abordadas. 
+Siéntase libre de investigar 
+cualquiera de estas otras sugerencias por su cuenta.

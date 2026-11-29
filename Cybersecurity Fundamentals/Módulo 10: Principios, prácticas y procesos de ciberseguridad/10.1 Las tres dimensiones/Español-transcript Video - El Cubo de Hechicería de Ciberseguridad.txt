@@ -1,0 +1,20 @@
+Este video es una descripción 
+general del laboratorio
+para el cuestionario de dispersión del 
+Cubo de Hechicería de Seguridad Cibernética. 
+Necesitará una PC o el dispositivo de su elección q
+ue tenga acceso a Internet. 
+¿Qué es el cubo de McCumber? 
+El cubo de McCumber fue desarrollado 
+por John McCumber en 1992. 
+Es un marco que se utiliza para establecer 
+y evaluar la seguridad de la información y 
+los sistemas de información. 
+Este es el objetivo del laboratorio. 
+Aprenderá las tres dimensiones 
+del marco McCumber Cube 
+y los elementos correspondientes 
+de cada una de las dimensiones. 
+Irás al sitio web de Quizlet 
+para probar tus conocimientos. 
+Esperamos que disfrute de este laboratorio.

@@ -1,0 +1,115 @@
+[00:00] Es un hecho bien conocido
+
+[00:01] que las amenazas a la ciberseguridad van en aumento
+
+[00:04] a medida que los ciberdelincuentes buscan explotar
+
+[00:06] cualquier vulnerabilidad que puedan encontrar
+
+[00:08] para robar información o dinero.
+
+[00:10] Y, sin embargo, la investigación 
+muestra que hay una escasez
+
+[00:13] de profesionales capacitados 
+para frenar esta tendencia.
+
+[00:16] La ciberseguridad te necesita,
+
+[00:18] y puedes elegir entre una amplia 
+gama de opciones profesionales.
+
+[00:22] No importa a qué trabajo aspire,
+
+[00:24] ya sea administrador de seguridad de redes,
+
+[00:27] oficial de inteligencia cibernética o hacker ético,
+
+[00:30] este curso proporciona una base sólida
+
+[00:32] para construir una carrera profesional exitosa.
+
+[00:35] Es hora de ponerse a trabajar.
+
+[00:37] La empresa de aprendizaje electrónico 
+Apollo continúa creciendo
+
+[00:40] y se ha expandido.
+
+[00:42] Ahora cuenta con una sede central,
+
+[00:44] tres sucursales ubicadas en diferentes ciudades
+
+[00:47] y una fuerza laboral remota
+
+[00:49] con muchos empleados que trabajan desde casa.
+
+[00:52] Internet ciertamente ha permitido que Apollo
+
+[00:54] aproveche el éxito,
+
+[00:55] pero también ha traído algunos riesgos.
+
+[00:59] Ante el aumento de las amenazas cibernéticas,
+
+[01:01] el especialista en seguridad cibernética de Apollo, 
+Guru, necesita un aprendiz
+
+[01:05] que lo ayude a comprender las diferentes formas
+
+[01:06] en que los ciberdelincuentes pueden intentar
+
+[01:08] explotar las vulnerabilidades de la empresa,
+
+[01:10] para que puedan implementar 
+las medidas de seguridad adecuadas.
+
+[01:14] En este curso, ayudará a Guru 
+a identificar las tácticas,
+
+[01:18] técnicas y procedimientos utilizados 
+por los ciberdelincuentes;
+
+[01:22] descubrir cómo se pueden usar tecnologías, productos
+
+[01:24] y procedimientos para proteger la confidencialidad,
+
+[01:28] garantizar la integridad
+
+[01:29] y brindar alta disponibilidad;
+
+[01:32] y explorar qué tecnologías y procesos se pueden usar
+
+[01:35] para defender todos los componentes de una red.
+
+[01:38] No hay mejor manera de aprender que en el trabajo.
+
+[01:41] Ponga en práctica sus conocimientos y habilidades
+
+[01:44] completando las diversas actividades 
+de laboratorio y de Packet Tracer.
+
+[01:47] Le recomendamos que los complete
+
+[01:49] en una PC de escritorio o portátil.
+
+[01:53] Tome las decisiones cibernéticas 
+correctas en el camino
+
+[01:55] y ayude a proteger a Apollo.
+
+[01:58] A medida que progrese y aumente su experiencia,
+
+[02:01] se le pedirá que asuma más responsabilidades
+
+[02:03] y complete tareas más avanzadas
+
+[02:05] en un esfuerzo por ayudar a Apollo a evitar
+
+[02:07] y reducir el riesgo de un ataque cibernético.
+
+[02:10] ¿Estás listo para el desafío?
+
+[02:12] Vamos a ver.
+
+[02:14] (música inspiradora)

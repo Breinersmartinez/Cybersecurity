@@ -1,0 +1,18 @@
+Este video es una descripción general
+del laboratorio para el análisis de riesgos.
+Para esta práctica de laboratorio, necesitará una PC
+o el dispositivo de su elección que incluye una calculadora.
+El análisis de riesgos es una parte importante
+del trabajo de un administrador de red.
+Deberá saber cómo analizar, priorizar,
+y calcular el costo de los eventos de seguridad,
+para poder implementar
+la mejor protección para su red.
+Estos son los objetivos de esta práctica de laboratorio.
+En la primera parte, aprenderá a calcular
+el riesgo cuantitativo de pérdida de activos,
+valor para la organización y para el público.
+También aprenderá cómo se analiza el riesgo cualitativo.
+En la segunda parte, calculará el costo de los riesgos
+en varios escenarios previstos.
+Esperamos que disfrute de este laboratorio.

@@ -1,0 +1,147 @@
+En esta práctica de laboratorio, utilizará Wireshark
+para capturar e inspeccionar el tráfico web:
+Tráfico Telnet y tráfico SSH.
+Wireshark es un analizador de protocolos
+que le permite ver lo que sucede en su red
+a nivel microscópico.
+Puede capturar paquetes y almacenarlos para su análisis sin conexión.
+Wireshark incluye muchas herramientas para una inspección profunda
+de cientos de protocolos de red.
+El primer paso es abrir una ventana de terminal en CSE-LABVM.
+(clic del mouse)
+El segundo paso es explorar el analizador de protocolos Wireshark.
+Para capturar tráfico en su VM,
+debe ejecutar Wireshark con privilegios escalados.
+Ingrese el comando sudo wireshark,
+y después ingrese password para la contraseña.
+Wireshark se abrirá.
+En la lista de interfaces, capturaremos
+tráfico de la interfaz de Ethernet
+y la interfaz de bucle invertido, así que haga clic en cualquiera
+(clic del mouse)
+y luego haga clic en Capture, Start
+También puede hacer clic en el icono de Sharkfin en la barra de herramientas.
+(clic del mouse)
+Abra Firefox,
+En Firefox, ingrese cisco.com.
+Regrese a Wireshark y haga clic en Capture, Stop.
+Alternativamente, puede hacer clic en el botón cuadrado
+junto al Sharkfin.
+Cierre Firefox.
+(clic del mouse)
+En Wireshark, verá el campo de filtro
+y tres paneles o áreas de trabajo clave.
+El campo Aplicar un filtro de visualización está
+directamente debajo de la barra de herramientas.
+El panel de lista de paquetes incluye las siguientes columnas
+para cada paquete capturado: número,
+la cantidad de paquetes y el orden numérico,
+Marca de tiempo para este paquete,
+Dirección IP de origen para este paquete,
+Dirección IP de destino para este paquete,
+el protocolo de este paquete, la cantidad de bytes capturados
+para este paquete y cualquier información adicional.
+El panel de detalles de paquetes muestra los protocolos
+y los campos de protocolo del paquete seleccionado.
+Observe que los campos se pueden expandir o contraer
+haciendo clic en la flecha junto al campo.
+El panel de bytes muestra los detalles de bytes
+del paquete seleccionado.
+A medida que selecciona partes del paquete
+en el panel de detalles del paquete,
+se resaltarán los bytes correspondientes
+en el panel de paquetes.
+El lado izquierdo muestra la representación hexadecimal
+de los bytes.
+El tercer paso es capturar y analizar
+tráfico no cifrado.
+En Wireshark, iniciae una nueva captura
+En el cuadro de diálogo Paquetes no guardados,
+Haga clic en Continue without Saving (Continuar sin guardar).
+(clic del mouse)
+Esto eliminará los paquetes de su última captura
+e iniciará una nueva captura.
+En su escritorio, haga doble clic en el icono Terminal.
+para abrir una nueva ventana del terminal.
+Puede simular un inicio de sesión remoto en su VM
+ingresando el comando telnet localhost,
+y luego iniciar sesión como cisco y password como contraseña.
+Ingrese exit para finalizar esta sesión de Telnet.
+Regrese a Wireshark y detenga la captura.
+En el campo Aplicar un filtro de visualización,
+type telnet and press enter.
+En la barra de herramientas, haga clic en el icono de lupa
+para encontrar un paquete.
+Ahora se muestran funciones de búsqueda adicionales
+debajo del campo Aplicar filtro de visualización.
+Haga clic en las flechas junto a Mostrar filtro,
+y cambiar a una cadena.
+(clic del mouse)
+Luego haga clic en las flechas al lado de Lista de paquetes,
+y cámbielo a Detalles del paquete.
+(clic del mouse)
+Para encontrar el paquete que solicita la información de inicio de sesión,
+escriba labvm login :.
+Haga clic en Find (Buscar).
+(clic del mouse)
+Wireshark resaltará el paquete
+que contiene el inicio de sesión de labvm.
+Se puede decir que el texto se envió sin cifrar
+porque puede leerlo.
+En el panel Lista de paquetes, haga clic en el paquete resaltado
+con inicio de sesión de labvm como datos para seleccionarlo.
+Para encontrar el nombre de usuario y la contraseña, use la flecha hacia abajo
+en el teclado para seleccionar el siguiente paquete.
+En el panel Detalles del paquete, debería ver
+el valor para datos bajo telnet es la primera letra que
+escribió en el campo para el inicio de sesión de labvm:
+que era c para Cisco.
+Si vuelve a hacer clic en la flecha hacia abajo,
+verá que el dato del siguiente paquete también es c
+porque el origen y el destino de la misma interfaz
+loopback 127.0.0.1.
+Wireshark enumera el paquete dos veces.
+Continúe presionando la tecla de flecha hacia abajo
+hasta llegar al último paquete
+con un valor de datos de o para el nombre de usuario Cisco.
+Haga clic en la flecha hacia abajo para el siguiente paquete
+hasta que vea los datos de la.
+Continúe presionando la flecha hacia abajo para leer
+los datos de los siguientes ocho paquetes
+que revelará una letra a la vez.
+Esa contraseña es la contraseña del usuario Cisco.
+P-a-s-s-w-o-r-d.
+Si continúa presionando la flecha hacia abajo
+a través del resto de los paquetes capturados,
+verás todos los textos enviados y recibidos
+durante la sesión de Telnet, incluido su comando exit
+en el mensaje de cierre de sesión.
+El cuarto paso es capturar y analizar el tráfico SSH cifrado.
+Comience una nueva captura.
+(clic de mouse)
+En el cuadro de diálogo Paquetes no guardados,
+click Continue without Saving.
+Esto eliminará los paquetes de su última captura.
+e iniciará una nueva captura.
+Regrese a la ventana abierta de su Terminal,
+(clic del mouse)
+e ingrese el comando SSH localhost.
+Si es la primera vez que usa el comando,
+el sistema le advierte sobre la autenticidad de localhost
+y le pregunta si desea continuar.
+Ingrese yes y luego password como contraseña para iniciar sesión.
+Ingrese exit para finalizar la sesión SSH.
+Regrese a Wireshark y detenga la captura.
+(clic de mouse)
+Si dejó telnet como término de búsqueda
+en el campo Aplicar filtro de visualización,
+no se enumerarán paquetes.
+Cambie el término de búsqueda de telnet a ssh.
+Todos los paquetes de su sesión SSH ahora deberían mostrarse
+en el panel de la lista de paquetes.
+En el panel de detalles del paquete, expanda los campos Protocolo SSH
+para ver el contenido.
+En el panel de lista de paquetes, haga clic en el primer paquete.
+Use la flecha hacia abajo para ver una variedad de paquetes SSH.
+Observe que el campo Protocolo SSH muestra
+que todos los datos están cifrados.

@@ -1,0 +1,253 @@
+En esta actividad de Packet Tracer,
+Configurar el fortalecimiento y la seguridad del router inalámbrico,
+configurará la seguridad inalámbrica en un router inalámbrico.
+Durante la instalación del router
+este fue configurado parcialmente
+pero tiene algunos problemas de seguridad que deben abordarse.
+También fortalecerá el router
+para ayudar a mitigar posibles ataques.
+Una vez completada la configuración de seguridad
+verificará las configuraciones de conectividad y seguridad.
+La mayoría de las tareas en esta actividad son calificadas.
+Haga clic en Check Results en cualquier momento para ver sus
+Ítems de la evaluación correctos e incorrectos.
+Mantendré la ventana de comprobación de resultados en la parte superior
+para que pueda ver el porcentaje de aumento correcto
+mientras completo las tareas.
+El cambio al modo lógico está deshabilitado.
+Además, las ubicaciones
+Data Center e ISP/Telco están bloqueadas.
+Parte uno, configure los ajustes de seguridad básicos
+para un router inalámbrico.
+La configuración inicial de un router inalámbrico doméstico
+puede suponer un riesgo de seguridad.
+Por ejemplo, si los agentes de amenazas
+conocen su dirección IP pública
+pueden buscar en Internet
+las credenciales de inicio de sesión predeterminadas de su router
+y acceder de forma remota al router.
+En esta parte, cambiará la contraseña del router
+y deshabilitará el inicio de sesión remoto.
+El primer paso es cambiar la contraseña predeterminada del router.
+Es importante establecer una contraseña muy segura
+o una frase de contraseña larga
+para evitar usuarios no autorizados
+cambien las configuraciones en el router.
+Haga clic en la ubicación home y luego en home office PC,
+solapa desktop, web browser.
+Conéctese al router Home Wireless Router en 192.168.0.1
+y luego ingrese admin como nombre de usuario y contraseña.
+Haga clic en la solapa administration.
+Ingrese cisconetacadrocks! en ambos campos de contraseña.
+Desplácese hasta la parte inferior y haga clic en Save Settings.
+El router solicita que se vuelva a autenticar.
+Vuelva a iniciar sesión con el usuario admin y la contraseña nueva
+y luego haga clic en continue.
+El paso dos es deshabilitar la administración remota.
+Los routers inalámbricos hogareños
+generalmente se envían con la configuración remota habilitada.
+Esto permite que los técnicos de su proveedor de servicios
+accedan a su dispositivo para ayudarlo a configurar su HomeNetwork
+o solucionar problemas.
+Sin embargo, esto puede ser un riesgo de seguridad
+porque un puerto debe estar abierto y escuchando
+para que el técnico se conecte al router.
+A menudo es posible cambiar el puerto
+y solo permiten el acceso HTTP,
+pero esto no ofrece ninguna medida de seguridad real
+porque un agente de amenazas podría detectar puertos abiertos
+e iniciar un ataque de contraseña contra el router.
+Si la administración remota es realmente necesaria
+sería mucho más seguro
+configurar una solución VPN.
+El router inalámbrico doméstico en esta actividad de Packet Tracer
+no admite VPN
+por lo tanto, deshabilitará la administración remota.
+Desde la solapa administration,
+haga clic en disabled junto a remote management.
+Haga clic en save settings.
+Tenga en cuenta que este cambio hará que Home Wireless Router se reinicie.
+Cierre el navegador web
+y haga clic en fast forward varias veces.
+Vuelva a Home Office PC y haga clic en IP Configuration
+para verificar si se reasigna el direccionamiento IP.
+En este caso, se reasigna el direccionamiento IP.
+Tenga en cuenta que puede ser necesario alternar entre DHCP y static
+hasta que Home Office PC reciba el direccionamiento IP
+desde la red 192.168.0/24.
+Cierre IP Configuration y luego haga clic en Web Browser.
+Navegue a 192.168.0.1
+y volver a autenticarse en preparación
+para la siguiente parte de la actividad.
+Parte dos, configurar la seguridad de la red del router inalámbrico.
+En este momento, cualquier persona que tenga un dispositivo inalámbrico
+dentro del alcance del router inalámbrico doméstico
+podría conectarse fácilmente y posiblemente acceder
+dispositivos de la red.
+Para evitar que esto suceda,
+en esta parte, protegerá las redes inalámbricas
+para que solo los dispositivos con la configuración correcta
+podrán conectarse a la red.
+El primer paso es configurar y transmitir
+el SSID de HomeNet.
+Actualmente, el router no está transmitiendo el SSID
+de las redes configuradas.
+Esta no es una medida de seguridad generalmente aceptada
+principalmente porque si un actor de amenazas
+estaba buscando una red para atacar,
+seguiría viendo la red sin nombre.
+Hay herramientas disponibles para detectar el tráfico
+para determinar el SSID.
+De hecho, la práctica de desactivar la transmisión del SSID
+podría potencialmente hacer de una red
+un objetivo más alto para el ataque
+porque el administrador está intentando ocultarla.
+Haga clic en la pestaña Wireless
+y luego para cada una de las tres redes,
+haga clic en enabled para SSID broadcast.
+Para cada una de las tres redes,
+cambie el SSID de default a HomeNet.
+Haga clic en save settings.
+El paso dos es configurar la seguridad
+para la red inalámbrica HomeNet.
+Quizás la medida de seguridad más importante
+fuera de cambiar la contraseña del router
+es encriptar el tráfico
+entre el router y los clientes inalámbricos.
+Sin cifrado, un agente de amenazas puede usar
+herramientas fáciles de usar y a menudo gratuitas para interceptar la comunicación
+con muy poco esfuerzo.
+Esto puede generar más ataques
+a medida que el agente de amenazas adquiere conocimiento
+sobre usted y su red.
+Desde la solapa wireless,
+haga clic en wireless security.
+Para cada una de las tres redes, configure lo siguiente:
+security mode, WPA2 personal, encryption AES
+y passphrase, ciscorocks.
+Haga clic en save settings.
+El paso tres es configurar la seguridad
+para la red inalámbrica Guest.
+El router permite dos redes inalámbricas independientes
+a configurar para cada radio.
+Esto puede ser útil cuando desea mantener el tráfico de invitados
+separado del tráfico en otras redes.
+Desde la solapa wireless, haga clic en guest network.
+Para cada una de las tres redes
+haga clic en enable guest profile.
+Configure cada red de invitado con el SSID guest net,
+enable broadcast, security mode WPA2 personal,
+encryption AES y passphrase, guestpass.
+Haga clic en save settings.
+Parte tres, configurar los clientes inalámbricos.
+El router inalámbrico doméstico se ha reforzado
+y la seguridad inalámbrica ha sido configurada.
+En esta parte, conectará de manera segura los clientes inalámbricos
+a la red.
+Paso uno, configurar la conectividad inalámbrica de las computadoras portátiles.
+Haga clic en Home Laptop1 ubicada en living room
+y luego haga clic en la solapa desktop, PC wireless.
+Haga clic en la solapa connect.
+Haga clic en la primera entrada de HomeNet y luego en Connect.
+Security is already set to WPA2 personal,
+Ingrese ciscorocks en Pre-shared Key y luego haga clic en Connect.
+y luego haga clic en Connect.
+Haga clic en la solapa Link Information.
+Debería ver el mensaje,
+"You have successfully connected to the access point."
+Si aún no está conectado,
+verificar la configuración del router inalámbrico doméstico
+e intente este paso nuevamente.
+Cierre la ventana de PC Wireless y haga clic en IP Configuration.
+Si la computadora portátil aún tiene una dirección
+asignada desde la169 red, como esta,
+alterne entre DHCP y Static
+hasta que reciba el direccionamiento IP
+desde la red 192.168.0.0/24.
+Repita este paso para Home Laptop 2 en la oficina del hogar
+pero use la primera entrada para GuestNet,
+Ingrese guestpass como Pre-shared Key.
+El segundo paso es configurar la conectividad inalámbrica
+para los dispositivos IOT.
+En la oficina en el hogar, en el estante superior de la estantería,
+haga clic en la cámara web del hogar.
+Haga clic en config wireless0.
+Ingrese HomeNet como SSID.
+Elija WPA2 PSK para la autenticación
+y luego introduzca ciscorocks para la frase de contraseña de PSK.
+Bajo IP configuration,
+haga clic en DHCP y verifique que el dispositivo haya recibido el direccionamiento IP
+desde la red 192.168.0.0/24.
+Alterne entre DHCP y Static si es necesario.
+Repita este paso para la sirena del hogar
+ubicada en el living room
+sobre la estantería y las puertas del hogar.
+Parte cuatro, verificar las configuraciones de conectividad y seguridad
+En esta parte, probará sus configuraciones
+y configuraciones de seguridad
+para asegurarse de que los dispositivos
+se comunican entre sí
+y que pueden conectarse a internet.
+El primer paso es probar la conectividad a Internet de las computadoras portátiles inalámbricas.
+Haga clic en Home Laptop 1, solapa desktop, web browser.
+Navegue a www.ptsecurity.com.
+Packet Tracer puede tardar varios segundos en converger.
+Puede hacer clic en fast forward time
+para acelerar el proceso
+hasta que se cargue la página web pública del centro de datos.
+Hice clic en fast forward time unas seis veces.
+Repita este paso para Home Laptop 2.
+El segundo paso es configurar la seguridad para Guest
+y la interconectividad de HomeNet.
+Guest y HomeNet
+no deberían poder conectarse o compartir recursos.
+Recordemos que Home Laptop 2
+está configurado para Guestwork
+y no debería tener
+acceso a los dispositivos en HomeNetwork.
+Utilice el método que desee para determinar la dirección IP
+de Home Laptop 1.
+Puede deslizar el mouse por arriba
+y ver que la dirección IP es 102.
+Puede hacer clic en la computadora portátil,
+vaya a IP Configuration.
+También puede ingresar al símbolo del sistema, ipconfig
+para ver la configuración IP.
+192.168.0.2.
+Haga clic en Home Laptop 2, solapa desktop, command prompt.
+Introduzca el comando ping
+seguido de la dirección IP de Home Laptop 1.
+Home Laptop 1 responde a los pings
+indicando que Home Laptop 2
+pueden acceder a los dispositivos en HomeNetwork.
+Deberá configurar el router para evitar que los hosts
+en diferentes redes se comuniquen entre sí.
+Desde la Home Office PC, si es necesario,
+Vuelva a iniciar sesión en Home Wireless Router
+Haga clic en la solapa wireless y luego en Guest Network.
+Desmarque la casilla junto a allow guest to see each other
+y acceda a la red local.
+Haga clic en save settings.
+Desde Home Laptop 2,
+intente hacer ping a Home Laptop 1 nuevamente.
+El ping ahora debería fallar.
+Esto indica que los hosts no pueden comunicarse entre las dos redes.
+entre las dos redes.
+Es posible que haya notado
+que mi porcentaje de avance es solo 97%.
+Haga clic en check results
+para averiguar qué elementos de la evaluación no están completos.
+Desplácese por la lista
+y encuentre lo que no está completo.
+Dice para la red inalámbrica de invitados 5g-2
+Tengo el tipo de autenticación incorrecto.
+Cierre la ventana check results
+y revise esa configuración.
+Para Guest Network,
+5GHz-2 network,
+Lo tengo configurado en WPA personal
+en lugar de WPA2 personal.
+Cambie la configuración, haga clic en save settings.
+Y ahora mi porcentaje es 100%.
+Esto completa la actividad de Packet Tracer,
+Configurar el fortalecimiento y la seguridad del router inalámbrico,

@@ -1,0 +1,247 @@
+[00:00] ¿Qué pasaría si pudiera ver el interior de una red de pequeñas empresas
+
+[00:03] o de internet?
+
+[00:05] Tal vez quieras configurar un sistema de internet de las cosas
+
+[00:08] o sistema IOT para alertarlo por teléfono,
+
+[00:11] cuando hay un problema en el entorno de su hogar.
+
+[00:14] Packet Tracer le permitirá hacer esta prueba de la red
+
+[00:17] sin tener el equipo físico.
+
+[00:19] Bienvenido a Cisco Packet Tracer.
+
+[00:21] El entorno de simulación que puede ayudarlo a hacer todo
+
+[00:24] eso y mucho más.
+
+[00:25] Packet Tracer le permite conectar
+
+[00:28] y configurar los dispositivos de red incluso si
+
+[00:30] no tiene acceso a equipo físico.
+
+[00:33] En esta actividad asistida por packet tracer llamada PTTA,
+
+[00:37] será guiado como si tuviera un profesor mirando
+
+[00:39] por encima del hombro, ayudándole cuando lo necesite.
+
+[00:42] Todas las actividades de la PTTA incluyen consejos
+
+[00:45] para ayudarte a completar las tareas.
+
+[00:47] Tú eliges el nivel de sugerencias que ves.
+
+[00:50] Estos niveles le permiten ajustar la cantidad
+
+[00:52] de apoyo que recibe a medida que completa las actividades.
+
+[00:56] Puedes ponerte a prueba haciendo la actividad
+
+[00:58] en niveles graduados de dificultad
+
+[01:00] mediante el uso de diferentes niveles de sugerencias.
+
+[01:02] El sistema de sugerencias de PTTA lo apoyará a medida que aprende.
+
+[01:06] Puede ver algunos PTTA en otros cursos,
+
+[01:09] pero tenga en cuenta que no todas las actividades de packet tracer
+
+[01:12] son PTTA.
+
+[01:14] Los otros tipos de actividades de packet tracer
+
+[01:16] no tienen este sistema de sugerencias.
+
+[01:19] Este PTTA en particular también tiene un tutorial incorporado
+
+[01:22] para ayudarlo a aprender a usar las actividades de la PTTA.
+
+[01:26] Vamos a empezar con este modo de exploración lógico
+
+[01:28] y físico.
+
+[01:31] Esta actividad te llevará más allá de explorar.
+
+[01:35] Requiere que conecte los dispositivos a los dispositivos de red,
+
+[01:38] instale un enrutador de respaldo y configure un nombre de host.
+
+[01:41] Serás apoyado por el sistema de sugerencias
+
+[01:43] en cada paso del camino.
+
+[01:45] Primero, decide tu nivel de sugerencia
+
+[01:47] desde ninguna sugerencia hasta todas las sugerencias.
+
+[01:49] Para esta demostración,
+
+[01:51] He elegido la configuración predeterminada de todas las sugerencias.
+
+[01:54] Antes de probar este PTTA, asegúrese de leer los antecedentes
+
+[01:57] e información de escenarios.
+
+[02:00] A medida que simulamos entornos y tareas del mundo real,
+
+[02:03] esto le dará detalles importantes a tener en cuenta
+
+[02:06] y notas importantes sobre
+
+[02:07] cómo proceder a través de la actividad.
+
+[02:09] Comencemos.
+
+[02:10] Para avanzar al siguiente conjunto de tareas,
+
+[02:13] tendrá que hacer clic en el botón next (siguiente).
+
+[02:15] El botón siguiente se mostrará cuando hayas completado
+
+[02:18] todas las tareas requeridas en una parte de la actividad.
+
+[02:22] También verá el cambio en el porcentaje de finalización,
+
+[02:25] mientras trabajas en las tareas.
+
+[02:27] Antes de empezar queremos que explore los aspectos
+
+[02:30] de la actividad e incluso haga un poco de planificación.
+
+[02:33] Algunos PTTA pueden abrirse con preguntas de respuesta abierta.
+
+[02:39] Las preguntas abiertas al comienzo de esta actividad le guían
+
+[02:42] en la exploración de los modos lógicos y físicos en Packet Tracer.
+
+[02:45] Incluso se le puede pedir que prediga lo que cree que sucederá,
+
+[02:49] y luego ver si está en lo correcto al final.
+
+[02:51] También se pueden proporcionar respuestas de muestra.
+
+[02:54] En muchos PTTA, verá estas preguntas abiertas
+
+[02:57] al final de la actividad.
+
+[02:59] Esto te da la oportunidad de reflexionar sobre lo que hiciste
+
+[03:02] y lo que aprendiste en la actividad.
+
+[03:05] No olvides enviar tus respuestas una vez que estén completas.
+
+[03:17] Aquí está el primer elemento de la lista de verificación
+
+[03:19] en esta actividad tutelada por packet tracer.
+
+[03:21] Habrá una marca de verificación verde
+
+[03:23] una vez que haya completado esta tarea.
+
+[03:25] En cualquier momento puedo hacer clic en el botón back (atrás)
+
+[03:27] para ir a la pantalla anterior.
+
+[03:29] Sin embargo, el botón next (siguiente) no está disponible
+
+[03:31] hasta que haya completado todas estas tareas.
+
+[03:33] Aquí está mi primera pista indicada por este signo de interrogación.
+
+[03:37] Las sugerencias se activarán en función de tu nivel de sugerencia.
+
+[03:40] Si eliges todos los consejos,
+
+[03:41] recibirás todas las pistas
+
+[03:43] que estén disponibles para esta actividad.
+
+[03:45] Las sugerencias críticas solo te darán la pista más esencial.
+
+[03:50] Las sugerencias no aparecerán de inmediato.
+
+[03:52] Esto le da la oportunidad de pensar en el problema
+
+[03:55] o tarea en cuestión antes de que se le dé una pista
+
+[03:58] que te lleve a la respuesta.
+
+[03:59] La configuración de más sugerencias muestra un nivel de sugerencias
+
+[04:02] entre todas las sugerencias y la configuración crítica.
+
+[04:05] Si estás preparado para un desafío, no puedes elegir pistas.
+
+[04:09] Recuerde que puede ajustar esta configuración de nivel de sugerencia
+
+[04:11] en cualquier momento durante la actividad.
+
+[04:14] En la ciudad de Seward necesito localizar la ubicación de la sucursal.
+
+[04:17] Observe que puedo acercar el zoom con las lupas.
+
+[04:23] Una vez que esté en la ubicación de la sucursal,
+
+[04:24] aparece mi primera casilla de verificación.
+
+[04:33] Tenga en cuenta que puede pasar el ratón sobre los cables
+
+[04:35] y ver qué tipo de cables son.
+
+[04:39] Mientras los conecta, también puede hacer zoom
+
+[04:42] o inspeccionar la parte delantera o trasera de los dispositivos.
+
+[04:50] Ahora que he completado los elementos a verificar en esta lista,
+
+[04:54] puedo avanzar a la siguiente pantalla.
+
+[04:57] Observe que mi tasa de finalización también ha aumentado.
+
+[05:00] Con fines de demostración,
+
+[05:02] me salté algunos de los pasos de este PTTA.
+
+[05:06] Estoy ahora en las preguntas de respuesta abierta
+
+[05:07] al final de esta actividad.
+
+[05:10] Quiero señalar aquí que estos paneles se pueden acoplar,
+
+[05:13] desacoplar y mover .
+
+[05:15] También puedo hacer zoom en este texto
+
+[05:18] haciendo clic con el botón derecho y, a continuación, haciendo zoom.
+
+[05:22] Después hago clic en submit (enviar),
+
+[05:24] y, a continuación, me llevan a la pantalla de resumen.
+
+[05:28] La pantalla de resumen te recuerda las tareas
+
+[05:30] que has completado en la actividad
+
+[05:32] y proporciona un resumen de las preguntas de respuesta abierta.
+
+[05:36] Esto ayuda a reforzar tu aprendizaje.
+
+[05:38] Ahora que tiene una idea de cómo funcionan las sugerencias de PTTA,
+
+[05:41] prueba la actividad por ti mismo.
+
+[05:44] Recuerda en cualquier momento de la actividad,
+
+[05:47] puedes cambiar los niveles de las pistas.
+
+[05:49] También puedes usar el botón reset (reinicio)
+
+[05:51] para volver a empezar la actividad.
+
+[05:57] Buena suerte con su primera actividad asistida en packet tracer.

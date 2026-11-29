@@ -1,0 +1,216 @@
+En estas actividad de Packet Tracer, 
+Comprobaciones de integridad de archivos y datos, 
+verificará la integridad de varios archivos 
+mediante hash para asegurarse de 
+que los archivos no hayan sido manipulados. 
+Si se sospecha que algún archivo ha sido manipulado, 
+debe enviarse a la PC de Sally 
+para que pueda analizar más a fondo el contenido. 
+El direccionamiento IP, la configuración de red 
+y las configuraciones de servicio ya están completas. 
+Utilizará los dispositivos cliente 
+para verificar y transferir 
+cualquier archivo sospechoso. 
+En esta actividad, también utilizará 
+la máquina virtual de CSE Lab. 
+Esta actividad hace uso 
+de las ubicaciones de la Sucursal, 
+la Sede Central y el ISP. 
+Dentro de la sucursal, 
+usaremos la computadora portátil BR-1 
+para acceder al servidor BR. 
+En el ISP Telco, 
+hay un servidor DNS. 
+Y en la Sede Central, 
+usaremos la computadora portátil de Sally, 
+HQ-Laptop-1, 
+y la computadora portátil de Bob, 
+HQ-Laptop-2. 
+Dentro del armario de cableado, 
+hay un servidor FTP, 
+al que accederemos desde la línea de comandos. 
+Parte 1, recuperar archivos 
+después de un ciberataque. 
+Los datos del cliente deben estar protegidos 
+y permanecer sin cambios 
+por personal no autorizado. 
+Al aplicar hash a los datos antes 
+y después de archivarlos, 
+puede saber si se ha cambiado 
+incluso en un carácter o incluso en un bit 
+porque los hash no coincidirán. 
+En esta parte, intentará recuperar archivos 
+de una copia de seguridad después de un ciberataque. 
+Paso 1, acceda al servidor BR desde la PC de Mike. 
+Haga clic en Sucursal 
+y luego en Laptop BR-1. 
+Haga clic en la pestaña Escritorio 
+y luego en Navegador web. 
+Ingrese la URL, branch.corp y haga clic en Ir. 
+Packet Tracer puede tardar 
+hasta un minuto en converger. 
+Puede hacer clic en Tiempo de avance rápido 
+para acelerar el proceso. 
+Haga clic en el enlace para 
+descargar los archivos más actuales. 
+Y podemos ver que el sitio web ha sido pirateado. 
+Si hace clic en el botón Avance rápido, 
+verá que se cargan más gráficos. 
+Hice clic seis veces. 
+El paso 2 es copiar los valores hash 
+de la última vez que se archivaron los archivos. 
+Debe restaurar los archivos que faltan 
+desde un servidor de copia de seguridad 
+ubicado en la sede central, 
+pero primero necesita los hash 
+de los archivos almacenados. 
+Estos hash se utilizarán 
+para garantizar la integridad 
+de los archivos de copia de seguridad. 
+Introduzca la URL, hq.corp. 
+Haga clic en el enlace 
+para ver los archivos más recientes 
+y sus valores hash. 
+Selecciona y copia todo el contenido. 
+Abra la VM de CSE Lab 
+y luego haga clic en Menú, 
+Editor de texto, Pluma. 
+Pegue el contenido de su portapapeles 
+en el documento en blanco. 
+Utilizará estos valores hash 
+para validar si un archivo está dañado o no. 
+El paso 3 es descargar los archivos 
+de respaldo a la PC de Mike. 
+Cierre el navegador web 
+y luego haga clic en Símbolo del sistema. 
+Conéctese al servidor FTP 
+de HQ ingresando ftp hq.corp. 
+Ingrese el nombre de usuario de Mike 
+y una contraseña de cisco123. 
+Ingrese el comando Dir 
+para ver los archivos actuales 
+almacenados en el servidor FTP. 
+Descargue los seis archivos 
+del cliente a la PC de Mike. 
+Finalice la sesión de FTP e ingrese el comando Dir 
+para verificar que los archivos del cliente 
+ahora están en la computadora portátil Br-1. 
+Segunda parte, use hashing 
+para verificar la integridad del archivo. 
+En esta parte, 
+use la VM de CSE Lab 
+para codificar el contenido 
+de los archivos que descargó. 
+Luego comparará el hash nuevo 
+con el hash anterior para ver 
+si los datos han cambiado. 
+Todos los archivos que hayan cambiado 
+desde que se archivaron 
+se enviarán a Sally 
+para que pueda investigar los cambios más adelante. 
+El primer paso es verificar los valores hash d
+e los archivos del cliente en la PC de Mike. 
+Cierre el símbolo del sistema 
+y luego haga clic en Editor de texto. 
+Haga clic en Archivo, Abrir 
+y seleccione el primer documento, 
+NEclients.txt, 
+y luego haga clic en Aceptar. 
+Copie todo el contenido del documento de texto. 
+Abra la máquina virtual de CSE Lab. 
+Haga doble clic en el icono Terminal. 
+Use el comando echo -n, 
+y pegue el contenido del archivo 
+entre comillas simples 
+y luego canalice el contenido 
+al comando md5sum. 
+Esto creará un hash para validar los datos 
+en el archivo NEclients.txt. 
+Compare el valor hash creado aquí 
+con un valor hash que copió anteriormente 
+en el documento de texto. 
+Este hash comienza con 4dff. 
+NEclients es 4dff. 
+Fíjate que son iguales. 
+Por lo tanto, sabe que Neclients.txt no está dañado. 
+Haga un hash del contenido de los 
+cinco archivos restantes 
+hasta que uno de los valores no coincida 
+con el hash calculado. 
+El hash SEclients.txt no coincide. 
+Por lo tanto, Mike le envía a Sally 
+un correo electrónico 
+sobre el archivo dañado. 
+Ya he escrito el correo electrónico. 
+El sitio web branch.corp ha sido pirateado.
+He restaurado todos los archivos 
+excepto SEclients.txt. 
+Los valores hash no coinciden. 
+Y luego pegué el hash antiguo y el hash nuevo. 
+Devuelvase a Packet Tracer 
+y cierre el Editor de texto. 
+Haga clic en Correo electrónico y luego en Redactar. 
+Escriba un correo electrónico 
+y envíelo a Sally a branch.corp 
+para informarle que el servidor 
+de archivos ha sido pirateado. 
+El tercer paso es descargar el 
+archivo sospechoso a la PC de Sally. 
+Navegue hasta el lado de HQ 
+y luego haga clic en HQ-Laptop-1. 
+Haga clic en la pestaña Escritorio, 
+Símbolo del sistema 
+y luego ingrese ftp hq.corp 
+para conectarse al servidor HQ-FTP. 
+Ingrese el nombre de usuario, Sally, 
+y la contraseña, cisco321. 
+Ingrese el comando Dir para ver 
+los archivos actuales almacenados 
+en el servidor FTP de HQ. 
+Descargue el archivo SEclients.txt. 
+Finalice la sesión FTP 
+y luego ingrese el comando Dir 
+para verificar que el archivo del cliente 
+manipulado ahora está en HQ-Laptop-1. 
+Sally analizará este archivo más tarde. 
+Tercera parte, use H Mac para verificar 
+la integridad del archivo. 
+Bob es el director financiero 
+y actualmente se encuentra en la sede central. 
+En esta parte, calculará y verificará 
+un código de autenticación de mensajes 
+basado en hash o HMac, 
+de un archivo crítico para asegurarse 
+de que son los mismos datos 
+desde la última vez que se usó el archivo. 
+HMac requiere una clave secreta 
+antes de que se pueda validar 
+la integridad del archivo. 
+Dentro del sitio HQ, abra HQ-Laptop-2. 
+Haga clic en Escritorio 
+y luego en Símbolo del sistema, 
+seguido del comando Dir. 
+Verifique que el archivo crítico llamado income.txt 
+esté en la computadora portátil. 
+Cierre la ventana del símbolo del sistema. 
+Haga clic en Editor de texto 
+y luego en Archivo, Abrir. 
+Haga clic en el documento income.txt 
+y haga clic en Aceptar. 
+Selecciona y copia todo el contenido. 
+En la VM de CSE Lab, 
+abra un documento nuevo en Pluma. 
+Pegue el contenido de su portapapeles 
+en el nuevo documento. 
+Guarde el documento como income.txt. 
+Cierra el documento. 
+Haga clic en la ventana del terminal. 
+En el símbolo del sistema, 
+ingrese el siguiente comando. 
+Esto creará un HMac para el archivo income.txt. 
+Tenga en cuenta la clave secreta, cisco123. 
+Verifique que el hash calculado coincida 
+con el hash almacenado en el archivo anterior. 
+Y los hashes coinciden. 
+Esto concluye esta actividad de Packet Tracer 
+Comprobaciones de integridad de archivos y datos.

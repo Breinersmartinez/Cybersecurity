@@ -1,0 +1,230 @@
+En esta actividad de Packet Tracer,
+Explorar archivo y cifrado de datos, 
+desempeñará el papel de un usuario 
+que accede al contenido cifrado de varios archivos 
+y transfiere un archivo a un servidor FTP. 
+Luego, en el papel de otro usuario, 
+descargará el archivo del servidor FTP 
+y descifrará el contenido del archivo. 
+El direccionamiento IP, la configuración de red 
+y las configuraciones de servicio ya están completas. 
+En esta actividad, también 
+utilizará su VM de CSE Lab, 
+con sus capacidades abiertas de SSL, 
+para descifrar archivos. 
+Tenga en cuenta que si bien SSL abierto 
+es la biblioteca de criptografía 
+de facto en la actualidad, 
+el uso que se presenta en esta actividad 
+no se recomienda para una protección sólida. 
+Esta actividad debe utilizarse únicamente 
+como una herramienta de aprendizaje. 
+Entonces, la actividad de Packet Tracer 
+se abre con la sucursal. 
+Siempre puedes subir un nivel para ver Greenville. 
+Todas las demás ubicaciones se 
+han eliminado en esta actividad. 
+Puede subir más a la vista del centro de la ciudad 
+para ver Carolina del Norte. 
+De vuelta en la sucursal, 
+los dispositivos que usaremos 
+son la computadoras portátiles VR1 y VR2, 
+y en el armario de cableado 
+hay un servidor, el servidor VR. 
+En la primera parte, 
+utilizará la computadora portátil de Mary, 
+que es la computadora portátil VR1, 
+para acceder al contenido de un archivo cifrado, 
+copiar el contenido y luego descifrar el contenido 
+mediante SSL abierto en la VM del laboratorio de CSE. 
+El primer paso es acceder a la información de inicio de sesión 
+en la computadora portátil de Mary. 
+Haga clic en la computadora portátil VR1, 
+luego en la pestaña del escritorio, luego en Editor de texto. 
+En la ventana del Editor de texto, 
+haga clic en Abrir archivo. 
+Haga clic en el documento maryftplogin.txt 
+y haga clic en Aceptar. 
+El segundo paso es descifrar la información 
+de la cuenta FTP de Mary. 
+Selecciona todo el texto del archivo maryftplogin.txt 
+y cópialo. 
+Abra la máquina virtual de CSE Lab. 
+Haga doble clic en el icono de la 
+terminal para abrir una terminal. 
+Aumentaré el tamaño. 
+Para revelar la información de inicio 
+de sesión de FTP para Mary, 
+use el comando echo para canalizar 
+el contenido de su portapapeles 
+al comando abrir SSL. 
+Tengo los comandos de las instrucciones de actividad 
+almacenados aquí en este archivo de texto 
+para copiar y pegar fácilmente. 
+La opción aes 256 cbc le dice a Open SSL 
+que use el sistema de cifrado avanzado 
+con una longitud de clave de 256 bits 
+y una cadena de bloques de cifrado. 
+La opción pdkdf2 
+habilita la función dos de derivación de clave 
+basada en contraseña, 
+que aplica un código de autenticación 
+de mensaje basado en hash, 
+o HMAC, a la contraseña, junto con (indistinto). 
+La opción A le dice a Open SSL 
+que codifique el mensaje cifrado 
+usando un método de codificación 
+diferente de base 64. 
+La opción D le dice a la aplicación 
+que descifre los datos. 
+Introduzca la contraseña de descifrado maryftp123. 
+El contenido se descifra 
+y el resultado muestra que el nombre 
+de usuario es Mary 
+y la contraseña es cisco321. 
+En la segunda parte, cargará datos cifrados 
+en el servidor FTP, 
+que es el servidor VR en el armario 
+de cableado de la sucursal. 
+El primer paso es ver el documento confidencial 
+en la computadora portátil VR1. 
+Regrese a la computadora portátil de Mary 
+y abra el Editor de texto, si es necesario, 
+y luego haga clic en Abrir archivo. 
+Haga clic en el documento clientinfo.enc 
+y haga clic en Aceptar. 
+Tenga en cuenta que la información del cliente 
+en este documento está encriptada. 
+El segundo paso es conectarse al servidor VR. 
+Cierre la ventana del Editor de texto 
+y luego haga clic en el símbolo del sistema. 
+Cuando se le solicite, ingrese el comando FTP, 
+seguido de 10.0.3.30, 
+que es la dirección IP del servidor VR. 
+Use las credenciales de Mary 
+que descifró anteriormente para autenticarse, 
+que vimos que eran Mary y cisco321. 
+El tercer paso es subir un archivo al servidor FTP. 
+En el indicador de FTP, ingrese el comando dir 
+para ver los archivos actuales almacenados 
+en el servidor. 
+Estas son todas las imágenes de iOS 
+para varios conmutadores y enrutadores de Cisco. 
+Utilice el comando put 
+para cargar el archivo clientinfo.enc en el servidor. 
+Y podemos ver que la transferencia está completa. 
+Ingrese quit para finalizar la sesión de FTP. 
+Si los actores de subprocesos capturaran 
+la sesión de transferencia de archivos, 
+¿qué estaría en texto claro? 
+Bueno, el nombre de usuario 
+y la contraseña para la sesión de FTP 
+se enviaron en texto claro, 
+pero el contenido del documento está encriptado. 
+En un escenario del mundo real, 
+usaría una aplicación de 
+transferencia de archivos segura, 
+como SFTP o Protocolo de copia segura (SCP). 
+Ambos protocolos se basan en un shell seguro, 
+o conexión SSH, 
+para cifrar todo el tráfico de la sesión. 
+Si el servidor estuviera ubicado de forma remota, 
+incluso podría usar una red privada virtual 
+o una conexión VPN, 
+que encriptaría todo el tráfico. 
+En la tercera parte, 
+utilizará la computadora portátil de Bob, 
+que es la computadora portátil VR2, 
+para acceder al contenido 
+del archivo que Mary almacenó en el servidor VR 
+para verificar cierta información del cliente. 
+El primer paso es acceder a la información de inicio de sesión 
+en la computadora portátil de Bob. 
+Haga clic en la computadora portátil VR2 y 
+luego abra el Editor de texto. 
+En la ventana del Editor de texto, 
+haga clic en Abrir archivo. 
+Haga clic en el documento bobftplogin.txt y 
+haga clic en Aceptar. 
+El segundo paso es descifrar la información 
+de la cuenta FTP de Bob. 
+Seleccione todo el texto del archivo bobftplogin.txt 
+y cópielo. 
+Vuelva a la ventana de terminal en CSE Lab VM. 
+Use el siguiente comando 
+para descifrar el contenido del archivo 
+y revelar la información de inicio de sesión 
+de FTP para Bob. 
+Ingrese la contraseña de descifrado bobftp123 
+y vemos que el nombre de usuario es Bob 
+y la contraseña es ninja123. 
+En la cuarta parte, descargará 
+y descifrará los datos confidenciales 
+almacenados en el servidor VR. 
+El primer paso es conectarse al servidor VR. 
+En la computadora portátil de Bob, 
+cierre la ventana del Editor de texto 
+y luego haga clic en el símbolo del sistema. 
+Cuando se le indique, conéctese a los servicios FTP 
+que se ejecutan en el servidor VR en 10.0.3.30 
+y luego autentíquese con las credenciales de Bob. 
+El segundo paso es descargar 
+el archivo a la PC de Bob. 
+Ingrese el comando dir para ver los archivos actuales 
+almacenados en el servidor VR 
+y copie el nombre del archivo 
+de información del cliente. 
+Utilice el comando get 
+para descargar el archivo 
+clientinfo.enc del servidor. 
+La transferencia está completa. 
+Ingrese quit para finalizar la sesión de FTP. 
+Ingrese el comando dir 
+y verifique que el archivo clientinfo.enc 
+esté ahora en la computadora portátil de Bob. 
+En la quinta parte, 
+descifrará el archivo clientinfo.enc. 
+El primer paso es obtener la clave de descifrado. 
+Ahora que Bob tiene el archivo, 
+necesita descifrarlo para poder leerlo. 
+Anteriormente, 
+Mary le envió a Bob un correo electrónico 
+con la clave de descifrado del archivo. 
+Utilice el programa de correo electrónico 
+para recuperar la clave de cifrado 
+del archivo clientinfo.enc. 
+Cierre la ventana del símbolo del sistema y 
+luego haga clic en el correo electrónico. 
+Haga clic en el correo electrónico 
+con la clave de descifrado del asunto 
+para ver la frase clave, cisco123. 
+El segundo paso es descifrar 
+el contenido del archivo clientinfo.enc. 
+Cierre la ventana de correo electrónico, 
+haga clic en Editor de texto, 
+abra el archivo y abra clientinfo.enc. 
+Seleccione todo el texto en el archivo clientinfo.enc 
+y cópielo. 
+Regrese a la VM de CSE Lab, haga clic en el menú 
+y luego haga clic en el Editor de texto, 
+Pluma, para abrirlo. 
+Pegue el contenido en el nuevo documento 
+y guarde el archivo como clientinfo.enc. 
+Cierra el archivo. 
+En la terminal, ingrese el comando LS 
+para verificar que la información del cliente 
+esté en el directorio actual. 
+Utilice este comando para descifrar clientinfo.enc. 
+El archivo de salida será clientinfo.txt. 
+Ingrese la clave de descifrado, que es cisco123. 
+Ingrese el comando LS para ver 
+que se ha agregado un nuevo archivo, 
+clientinfo.txt, al directorio. 
+Utilice cualquier método que desee 
+para abrir el archivo clientinfo.txt 
+para ver el contenido descifrado. 
+Usaremos el comando cat y el archivo está descifrado. 
+Ahora Bob puede verificar y, si es necesario, 
+editar información que podría estar equivocada. 
+Esto concluye esta actividad de Packet Tracer, 
+Explorar archivo y cifrado de datos.

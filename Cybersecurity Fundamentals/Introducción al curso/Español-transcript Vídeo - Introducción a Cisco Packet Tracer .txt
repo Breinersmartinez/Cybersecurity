@@ -1,0 +1,693 @@
+[00:00] - [Instructor] Hola a todos.
+
+[00:01] Bienvenido a Introducción
+a Cisco Packet Tracer
+
+[00:04] Tutorial en video
+
+[00:06] En este video,  voy a mostrarte
+las diferentes características
+
+[00:09] construidas dentro del programa
+como Cisco Packet Tracer.
+
+[00:12] A medida que empecemos, destacaremos algunos de
+
+[00:14] los componentes clave del uso de
+
+[00:16] la aplicación Cisco Packet Tracer.
+
+[00:19] Comencemos echando un vistazo a
+la barra de herramientas inferior
+
+[00:21] y estoy mirando la esquina inferior izquierda.
+
+[00:24] Aquí, tenemos una variedad de
+diferentes categorías
+
+[00:26] y en
+.
+
+[00:29] Por ejemplo,
+Network Devices (Dispositivos de red).
+
+[00:32] Esta opción está seleccionada de forma predeterminada.
+
+[00:34] En la categoría Network Devices,
+encontraremos la subcategoría
+
+[00:37] de Routers.
+
+[00:38] Con los routers seleccionados, veremos una variedad
+de diferentes
+
+[00:41] modelos disponibles para
+para poner en nuestra topología.
+
+[00:46] Si hago clic en el siguiente elemento, es Switches
+
+[00:49] dentro de nuestra categoría Network Devices.
+
+[00:51] Y luego mi lista ahora contendrá switches
+de red
+
+[00:55] que puedo implementar dentro de
+mi topología arriba.
+
+[00:58] La siguiente categoría es Hubs
+seguido por supuesto
+
+[01:01] por Wireless Devices (dispositivos inalámbricos), incluyendo
+luego la siguiente categoría
+
+[01:06] de Security (Seguridad)
+
+[01:08] y luego finalmente es la WAN Emulation (emulación WAN)
+
+[01:11] para nuestras redes de area extendida WAN.
+
+[01:14] Fuera de lacategoría Network Devices
+, podemos encontrar la siguiente
+
+[01:17] categoría principal de End Devices (Dispositivos finales).
+
+[01:20] Si hago clic en End Devices,
+nuestra subcategoría predeterminada
+
+[01:23] está en dispositivos finales de diferentes
+tipos de hosts
+
+[01:27] y otros equipos
+en nuestra red.
+
+[01:31] Hay otra
+Devices, que es Home (Hogar).
+
+[01:35] Y esto trae una gran cantidad de
+nuestros dispositivos IOT habilitados
+
+[01:38] para redes inteligentes.
+
+[01:41] Podemos ir más allá mirando los dispositivos
+de toda la ciudad, que estan
+
+[01:44] en la categoría de SmartCity
+dentro de End Devices.
+
+[01:49] Si continuamos el siguiente componente
+será Industrial
+
+[01:53] y luego incluso Power Grid. (Red electrica)
+
+[01:56] Todos ellos incorporan algunas características excelentes
+en Cisco Packet Tracer
+
+[01:59] y el tipo de dispositivos
+podemos implementar en una red.
+
+[02:03] Para ir aún más en el reino de
+internet de las cosas
+
+[02:05] conocido como IOT, tenemos otra categoría
+principal conocida como
+
+[02:09] Componentes y en Components encontrará
+una gran variedad
+
+[02:13] de diferentes tablas.
+
+[02:14] Además, tenemos otra
+subcategoría para Actuadores
+
+[02:18] e incluso Sensores.
+
+[02:20] Estos se pueden implementar
+en una red como
+
+[02:23] lo estamos haciendo ahora.
+
+[02:25] Para interconectar sus
+dispositivos, utilizaremos
+
+[02:28] la categoría Connections (Conexiones).
+
+[02:31] En la categoría Connections,
+tenemos dos subcategorías.
+
+[02:34] Tenemos Connections, que es
+un tipo común de cableado
+
+[02:37] que vamos a utilizar,
+sino tambiénotra subcategoría
+
+[02:40] es Structured Cabling (cableado estructurado).
+
+[02:42] Y aquí encontrará los artículos
+que están disponibles
+
+[02:44] en Vista física de Cisco Packet Tracer.
+
+[02:47] Y estos incluirán conectores de
+panel de conexión
+
+[02:49] y soportes de pared.
+
+[02:51] La siguiente categoría es Misceláneay
+aquí encontraremos
+
+[02:54] algunos dispositivos personalizados
+con componentes ya instalados.
+
+[03:00] Por último, la categoríade
+Multiuser Connection (Conexión Multiusuario)
+
+[03:03] nos permite interconectar nuestra
+instancia de Packet Tracer
+
+[03:06] con otras personas en nuestra red de área local
+
+[03:08] o incluso una conexión de red de área amplia.
+
+[03:12] Vamos a continuar creando una pequeña red
+
+[03:15] utilizando nuestra vista
+lógica de Cisco Packet Tracer.
+
+[03:20] Por defecto, podemos ver que nuestro Packet Tracer se ha
+abierto
+
+[03:22] en el modo de vista lógico.
+
+[03:24] Aquí es donde podemos construir
+una topología lógica.
+
+[03:27] Voy a seleccionar la categoría principal
+
+[03:29] en la barra de herramientas inferior de Network Devices (Dispositivos de red).
+
+[03:32] La selección predeterminada de nuevo es Routers.
+
+[03:34] Y seguiré adelante y echaré unvistazo a
+los routers disponibles.
+
+[03:38] En este momento, puede que quiera algo como
+
+[03:41] un 4331 router
+
+[03:44] Puedo hacer clic en eso y
+luego puedo hacer clic en
+
+[03:46] nuestra topología lógica.
+
+[03:48] Puedo continuar implementando ahora un
+de red.
+
+[03:52] Voy a hacer clic en la subcategoría para
+Switches
+
+[03:55] luego haré clic en el primer
+switch disponible.
+
+[03:58] Luego haré clic en mi topología lógica
+
+[04:01] y ya está listo.
+
+[04:04] En este momento, me gustaría agregar dos
+tres dispositivos finales.
+
+[04:08] Asi que hago clic en la
+categoria End Devices.
+
+[04:12] La subcategoría
+predeterminada de nuestros End Devices
+
+[04:15] ya está seleccionada.
+
+[04:17] Y voy a seguir adelante y tomar
+un PC y hacer clic en él,
+
+[04:20] lo pongo directamente en la topología lógica
+y una computadora portátil.
+
+[04:24] Voy a hacer clic y luego hacer clic
+en la topología lógica.
+
+[04:28] En este momento, me gustaría interconectarlos
+utilizando
+
+[04:31] nuestro cableado.
+
+[04:32] Eso está bajo nuestra categoría de Connections (Conexiones).
+
+[04:37] Voy a hacer clic en Connections (Conexiones).
+
+[04:38] La subcategoría predeterminada
+de Conexiones ya está seleccionada
+
+[04:42] y elegiré el cableado apropiado
+para interconectar
+
+[04:46] estos dispositivos con un router y un switch.
+
+[04:50] Voy a usar un cable straight-through (directo)
+
+[04:52] que es la tercera opción disponible.
+
+[04:54] Lo seleccionaré, haga clic en mi PC,
+
+[04:57] elija el puerto correspondiente
+de Fast Ethernet
+
+[05:01] y conectelo al switch.
+
+[05:04] Voy a elegir cualquier interfaz
+disponible
+
+[05:06] para la conectividad de red.
+
+[05:09] Repetiré esto conectando el
+cable de la computadora portátil
+
+[05:14] Fast Ethernet
+
+[05:17] al switch en
+de red disponible.
+
+[05:22] Por último, interconectaré ese
+switch al router
+
+[05:25] en nuestra topología local.
+
+[05:27] Tomaré el cable apropiado
+haciendo clic en él,
+
+[05:30] haga clic en un puerto disponible en el switch
+
+[05:34] y luego conectarlo al router
+
+[05:36] en la conexión de red disponible.
+
+[05:41] Verálas luces indicadoras
+que se muestran aquí
+
+[05:43] debido al estado del puerto y a la conectividad.
+
+[05:47] En este momento, tenemos
+una pequeña topología lógica construida.
+
+[05:51] Echaremos un vistazo a la
+topología física
+
+[05:54] de cómo seremos capaces de construir una red
+
+[05:56] e interconectarlos en
+la Vista física.
+
+[06:00] Voy a hacer clic en la pestaña Physical
+(Físico) y verás un cambio.
+
+[06:05] El cambio es que nuestra
+un poco más alta.
+
+[06:08] La barra de herramientas inferior podría estar en el medio del camino.
+
+[06:11] Tendremos nuestra capacidad de desplazarnos
+por el lado derecho
+
+[06:14] de nuestra pantalla por la pestaña deslizante.
+
+[06:17] Podemos ver que es el PC en
+el que he hecho clic
+
+[06:21] y lo pongo en latopología lógica
+junto con un cable
+
+[06:23] saliendo de ella.
+
+[06:25] Además, podemos ver que la
+computadora portátil ha sido posicionada
+
+[06:28] en la parte superior del PC.
+
+[06:29] Puedo hacer clic y arrastrarlo y
+ponerlo sobre la mesa
+
+[06:32] junto a la PC.
+
+[06:35] Si me desplazo hacia arriba, veré esos cables.
+
+[06:37] desde la PC y la computadora portátil que
+se conectan al switch.
+
+[06:40] Puedo hacer clic y arrastrar
+el switch y puedo bajarlo
+
+[06:44] en nuestro rack de red.
+
+[06:46] El switch está conectado al router.
+
+[06:49] Puedo hacer clic y bajar elrouter
+en el rack de red
+
+[06:52] con el fin de organizar
+estos dispositivos y su cableado.
+
+[06:57] En la vista física, tengo
+la capacidad de usar
+
+[06:59] mi barra de herramientas principal
+y tengo configuraciones para el zoom.
+
+[07:03] Voy a hacer clic en la lupa
+con un más para acercar.
+
+[07:09] Ahora tiene
+una mejor vista del router físico
+
+[07:13] con el cable que se conecta al
+switch físico.
+
+[07:16] Y luego, si me desplazo
+hacia abajo el switch físico
+
+[07:19] con las dos conexiones
+a los dispositivos abajo.
+
+[07:25] Si queremos gestionar nuestro
+ cableado ,haremos clic derecho
+
+[07:28] en un cable de red y nos presentará
+
+[07:30] tres opciones.
+
+[07:31] Podemos borrar el cable para
+eliminarlo por completo.
+
+[07:34] Podemos colorear el cable de un
+color diferente para que podamos identificar
+
+[07:38] el cable y así identificar
+ cualquier dispositivo conectado
+
+[07:41] a ese cable más fácilmente.
+
+[07:43] O podemos seleccionar Manage Cable,
+que tomará el cable
+
+[07:46] y lo guardará muy bien,
+lo que nos proporciona un buen
+
+[07:49] y ordenado espacio de trabajo.
+
+[07:50] En el mundo físico real
+nos permitiría organizar
+
+[07:53] nuestro cableado, asegurarlos apropiadamente
+
+[07:56] y evitar que se desconecteno
+se engarce.
+
+[07:59] No podemos utilizar Manage Cable en
+este momento para ningún dispositivo
+
+[08:03] ubicado en una mesa o en un estante.
+
+[08:06] Solo podemos usar esta opción
+Manage Cable (Gestionar cable) cuando los dispositivos
+
+[08:10] en nuestro rack de red en el lado izquierdo.
+
+[08:13] En este momento, me desplazaré
+ hacia arriba y puedenver
+
+[08:16] que tenemos nuestro switch y nuestro router.
+
+[08:19] Haré clic con el boton derecho en el switch
+
+[08:20] y puedo decir Manage All Cables on Device (Administrar todos los cables en el dispositivo).
+
+[08:24] Cuando selecciono eso, verá
+que el cableado
+
+[08:27] entre el switch y el
+router parece que desaparece.
+
+[08:30] En lugar de mantener nuestros
+cables bien ordenados
+
+[08:33] entre la conexión del switch real
+
+[08:35] a la conexión del router ascendente.
+
+[08:38] Si vuelvo a hacer clic con el
+botón derecho en ese switch, verás que
+
+[08:40] tenemos las opciones de Inspect Front
+(Inspeccionar frente), Inspect Rear (Inspeccionar detrás)
+
+[08:44] para eliminar el dispositivo o para
+desadministrar todos los cables
+
+[08:47] en el Dispositivo también.
+
+[08:48] Al desadministrar todos los cables
+en el dispositivo, vemos
+
+[08:51] el cable interconectado entre el
+router y el switch
+
+[08:54] reaparecer, colgando en la parte
+front al de nuestro rack de red.
+
+[08:58] Si hago clic derecho en ese
+switch y selecciono Inspeccionar frente
+
+[09:01] tendremos una visión más cercana
+de nuestro switch de red.
+
+[09:05] Una vez más, tenemos nuestras
+opciones de lupa para acercar.
+
+[09:08] Haré clic en acercar yluego
+me desplazaré hacia la derecha
+
+[09:12] y abajo con mi ventana Packet Tracer.
+
+[09:15] Podemos ver que tengo el puerto
+10 en el switch conectado
+
+[09:18] a un dispositivo.
+
+[09:19] Si paso el puntero sobre esa conexión,
+veremos que está conectada
+
+[09:22] al dispositivo PC cero.
+
+[09:25] También veremos que hay una luz de enlace
+encendida para el puerto 20.
+
+[09:28] Si paso el puntero sobre
+esa conexión ,veremos que está conectada
+
+[09:31] va hacia a la computadora portátil.
+
+[09:33] Y, por último, si paso el cursor
+sobre la conexión gigabit
+
+[09:37] en el extremo derecho del switch
+
+[09:38] veremos que esta se conecta al
+dispositivo router cero.
+
+[09:42] Esta es una gran información para
+que podamos documentar
+
+[09:44] y visualizar nuestra
+red física interconectada.
+
+[09:48] Pero también si cierro esto
+
+[09:51] de nuevo, podemos seguir esos cables
+
+[09:53] y ver dónde está
+la interconexión con los dispositivos.
+
+[09:56] Si hago clic con el botón derecho en el switch,
+
+[09:57] también podemos seleccionar Inspeccionar detrás.
+
+[10:00] Cuando hacemos clic en Inspeccionar detrás,
+
+[10:02] obtendremos una vista trasera
+del switch Cisco.
+
+[10:06] Una vez más, usaré mi lupa y
+podremos
+
+[10:09] para hacer clic y acercarla.
+
+[10:11] Aquí veremos la conexión de consola
+para que completemos
+
+[10:14] la configuración inicial del switch.
+
+[10:17] Además, notarás que no hay un botón
+de encendido
+
+[10:19] en el switch
+Cisco porque el switch de Cisco
+
+[10:21] se enciende automáticamente una
+vez que se conecte
+
+[10:23] con un cable de alimentación.
+
+[10:25] Para remover la alimentación, desconectaríamos el
+switch de Cisco
+
+[10:28] de cualquier fuente de energía.
+
+[10:31] Si me desplaza hacia el lado izquierdo
+
+[10:33] podemos hacer lo mismo con el router cero.
+
+[10:34] Podemos hacer clic con el botón derecho e Inspeccionar frente
+
+[10:37] y podemos acercar y obtener una mejor vista
+
+[10:39] del router Cisco
+y cualquier conexión, así como
+
+[10:43] cualquier ranura disponible en
+la que podemos instalar cualquier
+
+[10:46] componentes nuevo o funciones adicionales.
+
+[10:52] Puedo hacer clic derecho en el router de nuevo
+
+[10:53] y haga clic en Inspeccionar parte trasera.
+
+[10:55] Y de nuevo, voy a acercar
+ y aquí en el router
+
+[10:58] podemos ver que tenemos un puerto auxiliar.
+
+[11:01] Tenemos nuestro puerto de consola
+, así como tenemos
+
+[11:04] una interfaz de management.
+
+[11:06] En el lado derecho, veremos que tenemos un
+botón de encendido
+
+[11:09] y el estado actual
+del router está encendido.
+
+[11:12] Si hago clic en el botón de encendido,
+la luz verde se apagará
+
+[11:14] y ahora la alimentación está desactivada
+para el router.
+
+[11:18] Hago clic en él de nuevo
+y ahora el router está
+
+[11:20] arrancando ya que ha recibido energía.
+
+[11:24] Voy a hacer clic en la X para cerrar la vista trasera
+
+[11:27] del router Cisco.
+
+[11:30] Si queremos implementar nuevos
+dispositivos en esta
+
+[11:33] topología física, vamos
+autilizar nuestra barra de herramientas inferior.
+
+[11:37] Seleccionaré End Devices y
+en la subcategoría End Device (dispositivo final)
+
+[11:41] Me gustaría implementar un servidor.
+
+[11:43] Puedo hacer clic en el servidor y
+haré clic en
+
+[11:47] el rack de red.
+
+[11:49] Ese servidor se implementa ahora en
+el rack de red.
+
+[11:52] Podemos ver que está encendido
+y que tenemos
+
+[11:55] una interfaz de red lista para conectarse.
+
+[11:58] Voy a seguir adelante y hacer clic en Conexiones
+
+[12:00] y voy a hacer clic en un
+cable straight-through (directo).
+
+[12:03] Cuando hago clic en este
+cable straight-through (directo)
+
+[12:05] luego voy a hacer clic en la tarjeta de interfaz de red
+
+[12:07] para Fast Ethernet 0 del servidor.
+
+[12:10] Y luego haré clic en
+cualquier puerto que me gustaría
+
+[12:12] para conectarlo.
+
+[12:13] Si quieres una visión más cercana
+de qué puerto lo estoy conectando,
+
+[12:16] Siempre puedo hacer clic derecho en el switch
+
+[12:18] y haga clic en Inspeccionar frente
+y ampliar para una vista más cercana.
+
+[12:24] Con el zoom en el frente del switch
+
+[12:26] Puedo identificar
+fácilmente a cual puerto del switch
+
+[12:29] me gustaría conectarme.
+
+[12:31] Por ejemplo, me gustaría
+conectarme al puerto 24
+
+[12:34] que es FE 0/24 en este 2960 switch.
+
+[12:39] Cuando hago clic en ese puerto,
+el cable ahora está conectado.
+
+[12:42] Si siente que el cable se
+está perdiendo, siempre puede
+
+[12:45] hacer clic derecho en ese cable
+y cambiar el color
+
+[12:48] como mencionamos antes.
+
+[12:50] Puedo ponerlo rojo
+por ejemplo, y hacer clic en Aceptar.
+
+[12:53] Y ahora es mucho más fácil
+encontrar la conexión
+
+[12:55] desde el servidor a ese switch Cisco.
+
+[12:58] Esta es la potencia de Cisco Packet
+Tracer utilizando
+
+[13:00] las vistas lógicas y físicas.
+
+[13:04] Practique y disfrute usando
+Cisco Packet Tracer
+
+[13:07] para todas las configuraciones de red
+
+[13:09] y para cualquier escenario que
+
+[13:10] posiblemente podrías imaginar y construir.
